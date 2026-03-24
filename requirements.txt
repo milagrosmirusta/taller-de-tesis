@@ -1,0 +1,29 @@
+# NLP Tesis - Brand Monitoring Pipeline
+
+# Datos y procesamiento
+pandas==2.2.3
+numpy==1.26.4
+datasets==3.3.0
+
+# NLP core
+transformers==4.49.0
+torch==2.6.0
+spacy==3.8.4
+
+# Modelo spaCy en inglés (correr por separado):
+# python -m spacy download en_core_web_sm
+
+# Limpieza de texto
+nltk==3.9.1
+
+# Visualización
+matplotlib==3.10.1
+seaborn==0.13.2
+
+# Notebook
+jupyter==1.1.1
+ipykernel==6.29.5
+
+# Utilidades
+tqdm==4.67.1
+scikit-learn==1.6.1
