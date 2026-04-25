@@ -16,6 +16,9 @@ spacy==3.8.4
 # Limpieza de texto
 nltk==3.9.1
 
+# Sentiment: VADER
+vaderSentiment==3.3.2
+
 # Visualización
 matplotlib==3.10.1
 seaborn==0.13.2

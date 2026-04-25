@@ -6,3 +6,4 @@ __pycache__/
 dataset/
 outputs/*.csv
 outputs/*.png
+.DS_Store
