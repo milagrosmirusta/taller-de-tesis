@@ -9,9 +9,9 @@ from sklearn.metrics import classification_report
 
 from ner import build_ner_pipeline, evaluate_ner, GOLD_PATH as NER_GOLD_PATH
 from sentiment import (
-    build_vader,
+    build_finbert_pipeline,
     build_roberta_pipeline,
-    vader_label,
+    finbert_label,
     roberta_label,
     compare_models,
     run_sentiment,
@@ -24,7 +24,7 @@ SENTIMENT_GOLD_PATH = os.path.join(
 
 def evaluate_sentiment_gold(gold_path=SENTIMENT_GOLD_PATH):
     """
-    Evalúa VADER y RoBERTa contra etiquetas de sentimiento anotadas manualmente.
+    Evalúa FinBERT y RoBERTa contra etiquetas de sentimiento anotadas manualmente.
 
     El JSON tiene la estructura:
       [{"text": "...", "label": "positive|neutral|negative"}, ...]
@@ -39,14 +39,14 @@ def evaluate_sentiment_gold(gold_path=SENTIMENT_GOLD_PATH):
         gold = json.load(f)
 
     df = pd.DataFrame(gold)
-    analyzer = build_vader()
+    finbert_pipe = build_finbert_pipeline()
     roberta_pipe = build_roberta_pipeline()
 
-    df["vader_label"] = df["text"].apply(lambda t: vader_label(t, analyzer))
+    df["finbert_label"] = df["text"].apply(lambda t: finbert_label(t, finbert_pipe))
     df["roberta_label"] = df["text"].apply(lambda t: roberta_label(t, roberta_pipe))
 
     results = {}
-    for model in ("vader", "roberta"):
+    for model in ("finbert", "roberta"):
         pred_col = f"{model}_label"
         report = classification_report(
             df["label"],

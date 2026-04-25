@@ -8,7 +8,7 @@ Construir y evaluar un pipeline de procesamiento de lenguaje natural para monito
 
 ## Dataset
 
-AG News (clases Business y Sci/Tech) — ~60k noticias de entrenamiento, ~3.8k de test.
+AG News — categoría **Business** — 30 000 noticias de entrenamiento, 1 900 de test.
 
 **Limitaciones conocidas:**
 - AG News no está diseñado específicamente para marcas; las entidades ORG son de uso general.
@@ -32,15 +32,16 @@ AG News → Limpieza + filtro publinotas → NER (ORG) → Sentiment por oració
 - Métrica: Precisión, Recall, F1 a nivel entidad sobre gold standard de 100 noticias anotadas manualmente.
 
 ### Sentiment
-- Comparación RoBERTa vs. VADER por Macro-F1 sobre gold standard de 100 noticias con etiqueta manual (positive / neutral / negative).
+- Comparación **FinBERT vs. RoBERTa** por Macro-F1 sobre gold standard de 100 noticias con etiqueta manual (positive / neutral / negative).
 - Adicionalmente se reporta la tasa de acuerdo inter-modelo como proxy de consistencia.
 
 ## Decisiones metodológicas
 
 | Decisión | Justificación |
 |---|---|
+| Solo categoría Business | Dominio relevante para análisis de marca; Sci/Tech introduce ruido temático |
 | Filtrar publinotas | Contenido patrocinado tiene sentimiento artificialmente positivo hacia marcas, sesgando el análisis |
-| RoBERTa + VADER | Permite comparar un modelo basado en lexicón (rápido, sin GPU) vs. un modelo neuronal fine-tuned |
+| FinBERT vs. RoBERTa | Permite evaluar si el pre-entrenamiento en texto financiero mejora el rendimiento sobre noticias de negocios |
 | Gold standard manual | AG News no provee etiquetas de entidades ni sentimiento; la evaluación sin anotación propia no es posible |
 
 ## Setup

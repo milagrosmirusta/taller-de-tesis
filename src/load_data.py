@@ -13,8 +13,10 @@ DATA_DIR = os.path.join(os.path.dirname(__file__), "..", "dataset", "ag_news")
 # Patrones típicos de publinotas / contenido patrocinado.
 # Limitación conocida: AG News no etiqueta contenido patrocinado explícitamente;
 # este filtro heurístico es una aproximación conservadora.
+# 'advertising/advertisement' excluido del filtro: genera 434 falsos positivos
+# (artículos sobre la industria publicitaria que usan el término en contexto editorial).
 SPONSORED_PATTERNS = re.compile(
-    r"\b(press release|sponsored|advertis(ement|ing)|paid content|"
+    r"\b(press release|sponsored|paid content|"
     r"business wire|pr newswire|globe newswire|businesswire|prnewswire)\b",
     re.IGNORECASE,
 )
@@ -34,7 +36,7 @@ def load_data(split="train", filter_sponsored=True):
     df = pd.read_csv(path)
     class_map = {1: "World", 2: "Sports", 3: "Business", 4: "Sci/Tech"}
     df["category"] = df.iloc[:, 0].map(class_map)
-    df = df[df["category"].isin(["Business", "Sci/Tech"])].reset_index(drop=True)
+    df = df[df["category"] == "Business"].reset_index(drop=True)
     df["text_raw"] = df["Title"] + ". " + df["Description"]
 
     if filter_sponsored:
