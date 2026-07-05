@@ -1,20 +1,24 @@
 """
-Evaluación del pipeline completo.
-Combina NER y sentiment sobre el gold standard e imprime un reporte consolidado.
+Evaluación de sentimiento sobre el gold standard.
+Compara RoBERTa, FinBERT y el sistema híbrido FinBERT+LLM.
+
+La precisión del NER se evalúa por separado con ner_precision.py
+(ver README), ya que usa un criterio de anotación manual distinto
+(correcto/incorrecto por mención) en vez de las etiquetas de sentimiento.
 """
 import json
 import os
-import pandas as pd
-from sklearn.metrics import classification_report
+from dotenv import load_dotenv
+load_dotenv(os.path.join(os.path.dirname(__file__), "..", ".env"))
 
-from ner import build_ner_pipeline, evaluate_ner, GOLD_PATH as NER_GOLD_PATH
+import pandas as pd
+from sklearn.metrics import classification_report, f1_score
+
 from sentiment import (
     build_finbert_pipeline,
     build_roberta_pipeline,
     finbert_label,
     roberta_label,
-    compare_models,
-    run_sentiment,
 )
 
 SENTIMENT_GOLD_PATH = os.path.join(
@@ -22,74 +26,105 @@ SENTIMENT_GOLD_PATH = os.path.join(
 )
 
 
-def evaluate_sentiment_gold(gold_path=SENTIMENT_GOLD_PATH):
-    """
-    Evalúa FinBERT y RoBERTa contra etiquetas de sentimiento anotadas manualmente.
-
-    El JSON tiene la estructura:
-      [{"text": "...", "label": "positive|neutral|negative"}, ...]
-    """
+def load_annotated_gold(gold_path=SENTIMENT_GOLD_PATH) -> list[dict]:
     if not os.path.exists(gold_path):
         raise FileNotFoundError(
-            f"Gold standard de sentiment no encontrado en {gold_path}. "
-            "Generalo con create_sentiment_gold_template()."
+            f"Gold standard no encontrado en {gold_path}. "
+            "Generalo con: python create_gold_standard.py"
         )
-
     with open(gold_path, encoding="utf-8") as f:
         gold = json.load(f)
+    labeled = [r for r in gold if r.get("label") in ("positive", "neutral", "negative")]
+    print(f"[Gold] Registros anotados: {len(labeled)}/{len(gold)}")
+    return labeled
 
-    df = pd.DataFrame(gold)
+
+def evaluate_sentiment_gold(gold_path=SENTIMENT_GOLD_PATH, threshold: float = 0.80):
+    """
+    Evalúa RoBERTa, FinBERT y el sistema híbrido sobre el gold standard.
+    Imprime Macro-F1 de cada modelo y devuelve un dict con los resultados.
+    """
+    from hybrid_agent import (
+        build_finbert_pipeline as build_finbert_all_scores,
+        sweep_thresholds,
+        run_hybrid_on_gold,
+    )
+
+    gold = load_annotated_gold(gold_path)
+    if not gold:
+        print("No hay registros anotados. Completá el campo 'label' en el gold standard.")
+        return {}
+
+    # --- RoBERTa y FinBERT ---
+    print("\nCargando modelos...")
     finbert_pipe = build_finbert_pipeline()
     roberta_pipe = build_roberta_pipeline()
 
-    df["finbert_label"] = df["text"].apply(lambda t: finbert_label(t, finbert_pipe))
-    df["roberta_label"] = df["text"].apply(lambda t: roberta_label(t, roberta_pipe))
+    labels_true = [r["label"] for r in gold]
+    texts = [r["text"] for r in gold]
+
+    print("Corriendo FinBERT...")
+    fb_preds = [finbert_label(t, finbert_pipe) for t in texts]
+    print("Corriendo RoBERTa...")
+    rb_preds = [roberta_label(t, roberta_pipe) for t in texts]
 
     results = {}
-    for model in ("finbert", "roberta"):
-        pred_col = f"{model}_label"
+    for model_name, preds in [("finbert", fb_preds), ("roberta", rb_preds)]:
         report = classification_report(
-            df["label"],
-            df[pred_col],
+            labels_true, preds,
             labels=["positive", "neutral", "negative"],
             output_dict=True,
         )
-        results[model] = {"macro_f1": round(report["macro avg"]["f1-score"], 4)}
-        print(f"[{model.upper()}] Macro-F1: {results[model]['macro_f1']}")
+        macro_f1 = round(report["macro avg"]["f1-score"], 4)
+        results[model_name] = {"macro_f1": macro_f1, "report": report}
+        print(f"\n[{model_name.upper()}] Macro-F1: {macro_f1}")
+        print(classification_report(
+            labels_true, preds,
+            labels=["positive", "neutral", "negative"],
+        ))
 
-    winner = max(results, key=lambda m: results[m]["macro_f1"])
-    print(f"\nMejor modelo: {winner.upper()}")
+    # --- Hybrid sweep ---
+    print("\n--- Sweep de umbrales para el sistema híbrido ---")
+    sweep = sweep_thresholds(gold)
+
+    best = max(sweep, key=lambda r: r["macro_f1"])
+    results["hybrid_sweep"] = sweep
+    results["hybrid_best"] = best
+    print(f"\nMejor umbral: {best['threshold']} → Macro-F1={best['macro_f1']} | LLM rate={best['llm_rate']:.1%}")
+
+    # --- Hybrid con umbral elegido ---
+    print(f"\n--- Híbrido con threshold={threshold} ---")
+    hybrid_records = run_hybrid_on_gold(gold, threshold=threshold)
+    hybrid_preds = [r["hybrid_label"] for r in hybrid_records]
+    hybrid_f1 = round(f1_score(
+        labels_true, hybrid_preds,
+        labels=["positive", "neutral", "negative"],
+        average="macro",
+        zero_division=0,
+    ), 4)
+    results["hybrid"] = {"macro_f1": hybrid_f1, "threshold": threshold}
+    print(f"[HYBRID threshold={threshold}] Macro-F1: {hybrid_f1}")
+
+    # --- Resumen final ---
+    print("\n" + "=" * 50)
+    print("RESUMEN — Comparación de modelos")
+    print("=" * 50)
+    print(f"  RoBERTa:              Macro-F1 = {results['roberta']['macro_f1']}")
+    print(f"  FinBERT:              Macro-F1 = {results['finbert']['macro_f1']}")
+    print(f"  Híbrido (t={threshold}): Macro-F1 = {hybrid_f1}")
+    print(f"  Mejor umbral hallado: {best['threshold']} (Macro-F1={best['macro_f1']})")
+
     return results
 
 
-def create_sentiment_gold_template(df: pd.DataFrame, n=100, output_path=SENTIMENT_GOLD_PATH, text_col="text_clean"):
-    """
-    Genera plantilla JSON para anotación manual de sentimiento.
-    El campo 'label' queda vacío (anotador debe elegir: positive/neutral/negative).
-    """
-    sample = df.sample(n=n, random_state=99)[[text_col]].rename(columns={text_col: "text"})
-    records = [{"text": row["text"], "label": ""} for _, row in sample.iterrows()]
-    os.makedirs(os.path.dirname(output_path), exist_ok=True)
-    with open(output_path, "w", encoding="utf-8") as f:
-        json.dump(records, f, ensure_ascii=False, indent=2)
-    print(f"Plantilla de sentiment guardada en {output_path} ({n} noticias).")
-
-
-def run_full_evaluation():
-    """Corre evaluación completa de NER y sentiment contra gold standards."""
-    ner_pipe = build_ner_pipeline()
-
+def run_full_evaluation(threshold: float = 0.80):
+    """Corre la evaluación de sentiment (RoBERTa / FinBERT / Híbrido)."""
     print("=" * 50)
-    print("NER — Evaluación contra gold standard")
+    print("Sentiment — Evaluación RoBERTa / FinBERT / Híbrido")
     print("=" * 50)
-    ner_metrics = evaluate_ner(ner_pipe)
+    sentiment_metrics = evaluate_sentiment_gold(threshold=threshold)
 
-    print("\n" + "=" * 50)
-    print("Sentiment — Evaluación contra gold standard")
-    print("=" * 50)
-    sentiment_metrics = evaluate_sentiment_gold()
-
-    return {"ner": ner_metrics, "sentiment": sentiment_metrics}
+    return {"sentiment": sentiment_metrics}
 
 
 if __name__ == "__main__":
