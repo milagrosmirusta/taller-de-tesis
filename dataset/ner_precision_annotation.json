@@ -1,0 +1,1642 @@
+[
+  {
+    "text": "Intel growth not up to expectations. Santa Clara Semiconductor giant Intel on Tuesday said its third quarter profit jumped 15 percent from a year ago to 1.9 billion R12.",
+    "mention": "Intel",
+    "correct": true
+  },
+  {
+    "text": "Intel growth not up to expectations. Santa Clara Semiconductor giant Intel on Tuesday said its third quarter profit jumped 15 percent from a year ago to 1.9 billion R12.",
+    "mention": "Santa Clara Semiconductor",
+    "correct": true
+  },
+  {
+    "text": "Martha Stewart Appeals Conviction. Lawyers for Martha Stewart told a federal appeals court that she suffered a fundamentally unfair trial at the hands of prosecutors who incorrectly suggested she was accused of insider trading.",
+    "mention": "Martha",
+    "correct": false,
+    "note": "Incompleto, es Martha Stewart. Si bien no es una entidad per se, a los fines de este TP la tomaremos como entidad ya que es una gran inversora."
+  },
+  {
+    "text": "AWB sells stake in Futuris. The country 39 s grain exporter has been busy again, selling its stake of almost 15 per cent in Elders 39 parent company, Futuris.",
+    "mention": "AWB",
+    "correct": true
+  },
+  {
+    "text": "AWB sells stake in Futuris. The country 39 s grain exporter has been busy again, selling its stake of almost 15 per cent in Elders 39 parent company, Futuris.",
+    "mention": "Fu",
+    "correct": false,
+    "note": "Incompleto, es Futuris."
+  },
+  {
+    "text": "AWB sells stake in Futuris. The country 39 s grain exporter has been busy again, selling its stake of almost 15 per cent in Elders 39 parent company, Futuris.",
+    "mention": "##turis",
+    "correct": false,
+    "note": "artefacto de subtoken (fusión incompleta) — auto-marcado"
+  },
+  {
+    "text": "AWB sells stake in Futuris. The country 39 s grain exporter has been busy again, selling its stake of almost 15 per cent in Elders 39 parent company, Futuris.",
+    "mention": "Elders",
+    "correct": true
+  },
+  {
+    "text": "Qantas raises fuel surcharge. Qantas Airways has raised its fuel surcharge on domestic and international tickets by 4 and 7, respectively, because of the high price of oil.",
+    "mention": "Qantas",
+    "correct": false,
+    "note": "Incompleto, es Qantas Airways."
+  },
+  {
+    "text": "Qantas raises fuel surcharge. Qantas Airways has raised its fuel surcharge on domestic and international tickets by 4 and 7, respectively, because of the high price of oil.",
+    "mention": "Qantas Airways",
+    "correct": true
+  },
+  {
+    "text": "CNN to shut down its CNNfn network. CNN will shut down its struggling CNNfn financial news network in mid December, giving up its attempt after nine years to compete in a market dominated by CNBC.",
+    "mention": "CNN",
+    "correct": true
+  },
+  {
+    "text": "CNN to shut down its CNNfn network. CNN will shut down its struggling CNNfn financial news network in mid December, giving up its attempt after nine years to compete in a market dominated by CNBC.",
+    "mention": "CNNf",
+    "correct": false,
+    "note": "Incompleto, es CNNfn."
+  },
+  {
+    "text": "CNN to shut down its CNNfn network. CNN will shut down its struggling CNNfn financial news network in mid December, giving up its attempt after nine years to compete in a market dominated by CNBC.",
+    "mention": "CNNfn",
+    "correct": true
+  },
+  {
+    "text": "CNN to shut down its CNNfn network. CNN will shut down its struggling CNNfn financial news network in mid December, giving up its attempt after nine years to compete in a market dominated by CNBC.",
+    "mention": "CNBC",
+    "correct": true
+  },
+  {
+    "text": "News Corp. Shareholders Approve US Move Stock to Join S amp P500. News Corp. shareholders approved Rupert Murdoch 39 s plan to move his media company to the US from Australia, making it easier to raise money for expansion and allowing the stock to be",
+    "mention": "News Corp",
+    "correct": true
+  },
+  {
+    "text": "News Corp. Shareholders Approve US Move Stock to Join S amp P500. News Corp. shareholders approved Rupert Murdoch 39 s plan to move his media company to the US from Australia, making it easier to raise money for expansion and allowing the stock to be",
+    "mention": "S",
+    "correct": false,
+    "note": "Incompleto, es S amp P500."
+  },
+  {
+    "text": "Hewlett Packard 39 s new iPod highlights new product offerings. MIAMI Tech giant Hewlett Packard unveiled its own branded iPod music player as in introduced a revamped lineup of digital consumer products.",
+    "mention": "Hewlett Packard",
+    "correct": true
+  },
+  {
+    "text": "Hewlett Packard 39 s new iPod highlights new product offerings. MIAMI Tech giant Hewlett Packard unveiled its own branded iPod music player as in introduced a revamped lineup of digital consumer products.",
+    "mention": "MIAMI Tech",
+    "correct": false,
+    "note": "No es una entidad, están describiendo a Hewlett Packard."
+  },
+  {
+    "text": "Wal Mart s successis market driven. The liberal coterie is profiting by writing about the most successful company in this country s history quot How women pay for Wal Mart s success, quot Oct. 31 .",
+    "mention": "Wal Mart",
+    "correct": true
+  },
+  {
+    "text": "SEC Wants More Disclosure for Markets Reuters . Reuters U.S. stock markets would have to disclose executive pay and provide details of their regulatory programs, under new rules proposed by the Securities and Exchange Commission on Tuesday.",
+    "mention": "SEC",
+    "correct": false,
+    "note": "El nombre completo es Securities and Exchange Commission. Dudoso, podría ser correcto."
+  },
+  {
+    "text": "SEC Wants More Disclosure for Markets Reuters . Reuters U.S. stock markets would have to disclose executive pay and provide details of their regulatory programs, under new rules proposed by the Securities and Exchange Commission on Tuesday.",
+    "mention": "Markets Reuters",
+    "correct": false,
+    "note": "La entidad es Reuters."
+  },
+  {
+    "text": "SEC Wants More Disclosure for Markets Reuters . Reuters U.S. stock markets would have to disclose executive pay and provide details of their regulatory programs, under new rules proposed by the Securities and Exchange Commission on Tuesday.",
+    "mention": "Reuters",
+    "correct": true
+  },
+  {
+    "text": "SEC Wants More Disclosure for Markets Reuters . Reuters U.S. stock markets would have to disclose executive pay and provide details of their regulatory programs, under new rules proposed by the Securities and Exchange Commission on Tuesday.",
+    "mention": "Securities and Exchange Commission",
+    "correct": true
+  },
+  {
+    "text": "Blue Chip Stocks, Bond Prices, Oil Drop. NEW YORK Reuters U.S. blue chips ended lower on Monday as stock investors shrugged off lower oil prices to focus instead on a disappointing sales forecast from Wal Mart Stores, but the cheaper crude sent bond and gold prices lower.",
+    "mention": "Chip",
+    "correct": false,
+    "note": "Incompleto, es Blue Chip Stocks."
+  },
+  {
+    "text": "Blue Chip Stocks, Bond Prices, Oil Drop. NEW YORK Reuters U.S. blue chips ended lower on Monday as stock investors shrugged off lower oil prices to focus instead on a disappointing sales forecast from Wal Mart Stores, but the cheaper crude sent bond and gold prices lower.",
+    "mention": "NEW YOR",
+    "correct": false,
+    "note": "New York no es una entidad!"
+  },
+  {
+    "text": "Blue Chip Stocks, Bond Prices, Oil Drop. NEW YORK Reuters U.S. blue chips ended lower on Monday as stock investors shrugged off lower oil prices to focus instead on a disappointing sales forecast from Wal Mart Stores, but the cheaper crude sent bond and gold prices lower.",
+    "mention": "Reuters",
+    "correct": true
+  },
+  {
+    "text": "Blue Chip Stocks, Bond Prices, Oil Drop. NEW YORK Reuters U.S. blue chips ended lower on Monday as stock investors shrugged off lower oil prices to focus instead on a disappointing sales forecast from Wal Mart Stores, but the cheaper crude sent bond and gold prices lower.",
+    "mention": "Wal Mart Stores",
+    "correct": false,
+    "note": "La entidad es Wal Mart."
+  },
+  {
+    "text": "Boeing Probe Could Spur Rival Lawsuits. WASHINGTON Reuters A confession by the former No. 2 Air Force arms buyer that she steered contracts to her future employer, Boeing Co. BA.N, could spur legal challenges to old contract awards, legal experts said on Monday.",
+    "mention": "Boeing Probe",
+    "correct": false,
+    "note": "La entidad es Boeing."
+  },
+  {
+    "text": "Boeing Probe Could Spur Rival Lawsuits. WASHINGTON Reuters A confession by the former No. 2 Air Force arms buyer that she steered contracts to her future employer, Boeing Co. BA.N, could spur legal challenges to old contract awards, legal experts said on Monday.",
+    "mention": "S",
+    "correct": false
+  },
+  {
+    "text": "Boeing Probe Could Spur Rival Lawsuits. WASHINGTON Reuters A confession by the former No. 2 Air Force arms buyer that she steered contracts to her future employer, Boeing Co. BA.N, could spur legal challenges to old contract awards, legal experts said on Monday.",
+    "mention": "WASHINGTON Reuters",
+    "correct": true,
+    "note": "La entidad es Reuters, pero como hace alusión al Reuters deWashington, se considera correcto."
+  },
+  {
+    "text": "Boeing Probe Could Spur Rival Lawsuits. WASHINGTON Reuters A confession by the former No. 2 Air Force arms buyer that she steered contracts to her future employer, Boeing Co. BA.N, could spur legal challenges to old contract awards, legal experts said on Monday.",
+    "mention": "Air Force",
+    "correct": false
+  },
+  {
+    "text": "Boeing Probe Could Spur Rival Lawsuits. WASHINGTON Reuters A confession by the former No. 2 Air Force arms buyer that she steered contracts to her future employer, Boeing Co. BA.N, could spur legal challenges to old contract awards, legal experts said on Monday.",
+    "mention": "Boeing Co. BA. N",
+    "correct": true
+  },
+  {
+    "text": "Asian Stocks Rise on U.S. Tech Advances. SINGAPORE Reuters Investors bought shares in Asian exporters and electronics firms such as Fujitsu Ltd. on Tuesday, buoyed by a favorable outlook from U.S. technology bellwethers and a slide in oil prices.",
+    "mention": "Asian Stock",
+    "correct": false
+  },
+  {
+    "text": "Asian Stocks Rise on U.S. Tech Advances. SINGAPORE Reuters Investors bought shares in Asian exporters and electronics firms such as Fujitsu Ltd. on Tuesday, buoyed by a favorable outlook from U.S. technology bellwethers and a slide in oil prices.",
+    "mention": "U",
+    "correct": false
+  },
+  {
+    "text": "Asian Stocks Rise on U.S. Tech Advances. SINGAPORE Reuters Investors bought shares in Asian exporters and electronics firms such as Fujitsu Ltd. on Tuesday, buoyed by a favorable outlook from U.S. technology bellwethers and a slide in oil prices.",
+    "mention": "Tech Advances",
+    "correct": false
+  },
+  {
+    "text": "Asian Stocks Rise on U.S. Tech Advances. SINGAPORE Reuters Investors bought shares in Asian exporters and electronics firms such as Fujitsu Ltd. on Tuesday, buoyed by a favorable outlook from U.S. technology bellwethers and a slide in oil prices.",
+    "mention": "SINGAP",
+    "correct": false
+  },
+  {
+    "text": "Asian Stocks Rise on U.S. Tech Advances. SINGAPORE Reuters Investors bought shares in Asian exporters and electronics firms such as Fujitsu Ltd. on Tuesday, buoyed by a favorable outlook from U.S. technology bellwethers and a slide in oil prices.",
+    "mention": "Reuters Investors",
+    "correct": true
+  },
+  {
+    "text": "Asian Stocks Rise on U.S. Tech Advances. SINGAPORE Reuters Investors bought shares in Asian exporters and electronics firms such as Fujitsu Ltd. on Tuesday, buoyed by a favorable outlook from U.S. technology bellwethers and a slide in oil prices.",
+    "mention": "Fujitsu Ltd",
+    "correct": true
+  },
+  {
+    "text": "Surprise drop US wholesale prices is mixed news for economy AFP . AFP A surprise drop in US wholesale prices in August showed inflation apparently in check, but analysts said this was good and bad news for the US economy.",
+    "mention": "AFP",
+    "correct": true
+  },
+  {
+    "text": "Forstmann to Buy IMG, Talent Agency for Kate Moss, James Brown. Forstmann Little amp Co., the New York buyout form led by Theodore Forstmann, agreed to buy IMG, the talent agency representing fashion model Kate Moss and soul singer James Brown among",
+    "mention": "Forstmann",
+    "correct": true
+  },
+  {
+    "text": "Forstmann to Buy IMG, Talent Agency for Kate Moss, James Brown. Forstmann Little amp Co., the New York buyout form led by Theodore Forstmann, agreed to buy IMG, the talent agency representing fashion model Kate Moss and soul singer James Brown among",
+    "mention": "IMG",
+    "correct": true
+  },
+  {
+    "text": "Forstmann to Buy IMG, Talent Agency for Kate Moss, James Brown. Forstmann Little amp Co., the New York buyout form led by Theodore Forstmann, agreed to buy IMG, the talent agency representing fashion model Kate Moss and soul singer James Brown among",
+    "mention": "Talent Agency",
+    "correct": false
+  },
+  {
+    "text": "Forstmann to Buy IMG, Talent Agency for Kate Moss, James Brown. Forstmann Little amp Co., the New York buyout form led by Theodore Forstmann, agreed to buy IMG, the talent agency representing fashion model Kate Moss and soul singer James Brown among",
+    "mention": "Forstmann Little amp Co.",
+    "correct": true
+  },
+  {
+    "text": "Forstmann to Buy IMG, Talent Agency for Kate Moss, James Brown. Forstmann Little amp Co., the New York buyout form led by Theodore Forstmann, agreed to buy IMG, the talent agency representing fashion model Kate Moss and soul singer James Brown among",
+    "mention": "##mann",
+    "correct": false,
+    "note": "artefacto de subtoken (fusión incompleta) — auto-marcado"
+  },
+  {
+    "text": "Euro firms on upbeat IFO report. The euro edged higher in European morning trade on Friday as Germanys influential IFO survey beat expectations. The index of business sentiment rose to 96.2 in December, the highest",
+    "mention": "IFO",
+    "correct": false,
+    "note": "Dudoso, es una indicador económico."
+  },
+  {
+    "text": "Eurozone finance ministers mull rising euro, stability pact. BRUSSELS AFP Eurozone finance ministers were to focus at a meeting on the rise of the single currency to record levels against the dollar, with swelling deficits also set to share the limelight.",
+    "mention": "Eurozone",
+    "correct": false
+  },
+  {
+    "text": "Eurozone finance ministers mull rising euro, stability pact. BRUSSELS AFP Eurozone finance ministers were to focus at a meeting on the rise of the single currency to record levels against the dollar, with swelling deficits also set to share the limelight.",
+    "mention": "BR",
+    "correct": false
+  },
+  {
+    "text": "Eurozone finance ministers mull rising euro, stability pact. BRUSSELS AFP Eurozone finance ministers were to focus at a meeting on the rise of the single currency to record levels against the dollar, with swelling deficits also set to share the limelight.",
+    "mention": "##FP",
+    "correct": false,
+    "note": "artefacto de subtoken (fusión incompleta) — auto-marcado"
+  },
+  {
+    "text": "China 39 s Investment in Construction Slips. China 39 s investment in construction and factory equipment, a key growth indicator, slowed slightly in November on lower public spending, but local level investments surged, the government reported Thursday.",
+    "mention": "Investment in Construction Slips",
+    "correct": false
+  },
+  {
+    "text": "Avon Lowers U.S. Sales Forecast. CHICAGO Reuters Avon Products Inc. AVP.N on Friday posted a 33 percent increase in third quarter profit, but continued concerns over weakness in the United states pushed the stock 7 percent lower.",
+    "mention": "Avon",
+    "correct": true
+  },
+  {
+    "text": "Avon Lowers U.S. Sales Forecast. CHICAGO Reuters Avon Products Inc. AVP.N on Friday posted a 33 percent increase in third quarter profit, but continued concerns over weakness in the United states pushed the stock 7 percent lower.",
+    "mention": "U. S. Sales Forecast",
+    "correct": false
+  },
+  {
+    "text": "Avon Lowers U.S. Sales Forecast. CHICAGO Reuters Avon Products Inc. AVP.N on Friday posted a 33 percent increase in third quarter profit, but continued concerns over weakness in the United states pushed the stock 7 percent lower.",
+    "mention": "CHICAGO",
+    "correct": false
+  },
+  {
+    "text": "Avon Lowers U.S. Sales Forecast. CHICAGO Reuters Avon Products Inc. AVP.N on Friday posted a 33 percent increase in third quarter profit, but continued concerns over weakness in the United states pushed the stock 7 percent lower.",
+    "mention": "Reuters Avon Products Inc",
+    "correct": true
+  },
+  {
+    "text": "Avon Lowers U.S. Sales Forecast. CHICAGO Reuters Avon Products Inc. AVP.N on Friday posted a 33 percent increase in third quarter profit, but continued concerns over weakness in the United states pushed the stock 7 percent lower.",
+    "mention": "A",
+    "correct": false
+  },
+  {
+    "text": "Avon Lowers U.S. Sales Forecast. CHICAGO Reuters Avon Products Inc. AVP.N on Friday posted a 33 percent increase in third quarter profit, but continued concerns over weakness in the United states pushed the stock 7 percent lower.",
+    "mention": "##VP. N",
+    "correct": false,
+    "note": "artefacto de subtoken (fusión incompleta) — auto-marcado"
+  },
+  {
+    "text": "Sun, Kodak Move Forward After 92 Million Settlement. quot Sun is in this big battle with Microsoft for enterprise commitments, quot Jonathan Eunice, an analyst with the research firm Illuminata, told the E Commerce Times.",
+    "mention": "Sun",
+    "correct": false
+  },
+  {
+    "text": "Sun, Kodak Move Forward After 92 Million Settlement. quot Sun is in this big battle with Microsoft for enterprise commitments, quot Jonathan Eunice, an analyst with the research firm Illuminata, told the E Commerce Times.",
+    "mention": "Kodak",
+    "correct": true
+  },
+  {
+    "text": "Sun, Kodak Move Forward After 92 Million Settlement. quot Sun is in this big battle with Microsoft for enterprise commitments, quot Jonathan Eunice, an analyst with the research firm Illuminata, told the E Commerce Times.",
+    "mention": "Microsoft",
+    "correct": true
+  },
+  {
+    "text": "Sun, Kodak Move Forward After 92 Million Settlement. quot Sun is in this big battle with Microsoft for enterprise commitments, quot Jonathan Eunice, an analyst with the research firm Illuminata, told the E Commerce Times.",
+    "mention": "Illuminata",
+    "correct": true
+  },
+  {
+    "text": "Sun, Kodak Move Forward After 92 Million Settlement. quot Sun is in this big battle with Microsoft for enterprise commitments, quot Jonathan Eunice, an analyst with the research firm Illuminata, told the E Commerce Times.",
+    "mention": "E Commerce Times",
+    "correct": true
+  },
+  {
+    "text": "Delta to cut up to 6,900 jobs. CHICAGO Delta Air Lines DAL said Wednesday it plans to eliminate between 6,000 and 6,900 jobs during the next 18 months, implement a 10 across the board pay reduction and reduce employee benefits.",
+    "mention": "Delta",
+    "correct": true
+  },
+  {
+    "text": "Delta to cut up to 6,900 jobs. CHICAGO Delta Air Lines DAL said Wednesday it plans to eliminate between 6,000 and 6,900 jobs during the next 18 months, implement a 10 across the board pay reduction and reduce employee benefits.",
+    "mention": "CHICAGO Delta Air Lines DAL",
+    "correct": true
+  },
+  {
+    "text": "Final terms detailed on Invesco accord. Colorado Attorney General Ken Salazar on Friday announced final terms of a settlement over abusive trading practices at the defunct Invesco Funds Group and its sister company AIM Investments.",
+    "mention": "In",
+    "correct": false
+  },
+  {
+    "text": "Final terms detailed on Invesco accord. Colorado Attorney General Ken Salazar on Friday announced final terms of a settlement over abusive trading practices at the defunct Invesco Funds Group and its sister company AIM Investments.",
+    "mention": "##vesco",
+    "correct": false,
+    "note": "artefacto de subtoken (fusión incompleta) — auto-marcado"
+  },
+  {
+    "text": "Final terms detailed on Invesco accord. Colorado Attorney General Ken Salazar on Friday announced final terms of a settlement over abusive trading practices at the defunct Invesco Funds Group and its sister company AIM Investments.",
+    "mention": "##vesco Funds Group",
+    "correct": false,
+    "note": "artefacto de subtoken (fusión incompleta) — auto-marcado"
+  },
+  {
+    "text": "Final terms detailed on Invesco accord. Colorado Attorney General Ken Salazar on Friday announced final terms of a settlement over abusive trading practices at the defunct Invesco Funds Group and its sister company AIM Investments.",
+    "mention": "AIM Investments",
+    "correct": true
+  },
+  {
+    "text": "A timeline of McDonald 39 s CEOs. December 2002 Jack M. Greenberg retires after four years as chairman and CEO as the company struggles to emerge from a deep, two year slump.",
+    "mention": "McDonald",
+    "correct": true
+  },
+  {
+    "text": "Report Housing Industry Set for Trouble. NEW YORK Reuters Homebuilders are set for trouble ahead, with next year s earnings from four of the leading housing companies set to run lower than Wall Street expects, according to a hedge fund manager quoted in the latest edition of Barron s.",
+    "mention": "Housing Industry",
+    "correct": false
+  },
+  {
+    "text": "Report Housing Industry Set for Trouble. NEW YORK Reuters Homebuilders are set for trouble ahead, with next year s earnings from four of the leading housing companies set to run lower than Wall Street expects, according to a hedge fund manager quoted in the latest edition of Barron s.",
+    "mention": "NEW YORK",
+    "correct": false
+  },
+  {
+    "text": "Report Housing Industry Set for Trouble. NEW YORK Reuters Homebuilders are set for trouble ahead, with next year s earnings from four of the leading housing companies set to run lower than Wall Street expects, according to a hedge fund manager quoted in the latest edition of Barron s.",
+    "mention": "Reuters",
+    "correct": true
+  },
+  {
+    "text": "Report Housing Industry Set for Trouble. NEW YORK Reuters Homebuilders are set for trouble ahead, with next year s earnings from four of the leading housing companies set to run lower than Wall Street expects, according to a hedge fund manager quoted in the latest edition of Barron s.",
+    "mention": "##bu",
+    "correct": false,
+    "note": "artefacto de subtoken (fusión incompleta) — auto-marcado"
+  },
+  {
+    "text": "Report Housing Industry Set for Trouble. NEW YORK Reuters Homebuilders are set for trouble ahead, with next year s earnings from four of the leading housing companies set to run lower than Wall Street expects, according to a hedge fund manager quoted in the latest edition of Barron s.",
+    "mention": "Barron s",
+    "correct": true
+  },
+  {
+    "text": "Referendum confirmed, Chvez looks ahead. CARACAS Venezuelan leader Hugo Chvez urged his foes to accept their defeat and move on yesterday, after an audit of last week 39 s recall referendum confirmed the president 39 s victory.",
+    "mention": "CARACA",
+    "correct": false
+  },
+  {
+    "text": "US Real Estate Investors Eye Mexico. US real estate investors are heading south of the border, putting their money in an array of projects and properties they believe will generate attractive returns from Mexico 39 s growing economy.",
+    "mention": "US Real Estate Investors Eye Mexico",
+    "correct": false
+  },
+  {
+    "text": "Update 4 Microsoft Judge Calls Surprise Meeting. A European Union judge said Thursday he will continue to take into account testimony from the EU 39 s biggest former allies in its antitrust case against Microsoft, an indication their desertion would not affect the case.",
+    "mention": "Microsoft",
+    "correct": true
+  },
+  {
+    "text": "Update 4 Microsoft Judge Calls Surprise Meeting. A European Union judge said Thursday he will continue to take into account testimony from the EU 39 s biggest former allies in its antitrust case against Microsoft, an indication their desertion would not affect the case.",
+    "mention": "European Union",
+    "correct": true,
+    "note": "Corregido: es la Unión Europea (organización), no Estados Unidos ni un país."
+  },
+  {
+    "text": "Update 4 Microsoft Judge Calls Surprise Meeting. A European Union judge said Thursday he will continue to take into account testimony from the EU 39 s biggest former allies in its antitrust case against Microsoft, an indication their desertion would not affect the case.",
+    "mention": "EU",
+    "correct": true,
+    "note": "Corregido: es la Unión Europea (organización), no Estados Unidos."
+  },
+  {
+    "text": "Hub consumer group joins AFL CIO in AstraZeneca suit. The AFL CIO and a Boston based consumer advocacy group sued AstraZeneca yesterday, accusing the drug manufacturer of deceptively selling doctors and patients on the idea that Nexium, the nation s most heavily advertised prescription drug, is an improved purple pill.",
+    "mention": "AFL CIO",
+    "correct": true,
+    "note": "El nombre completo es American Federation of Labor and Congress of Industrial Organizations, pero se usa el acrónimo."
+  },
+  {
+    "text": "Hub consumer group joins AFL CIO in AstraZeneca suit. The AFL CIO and a Boston based consumer advocacy group sued AstraZeneca yesterday, accusing the drug manufacturer of deceptively selling doctors and patients on the idea that Nexium, the nation s most heavily advertised prescription drug, is an improved purple pill.",
+    "mention": "AstraZeneca",
+    "correct": true
+  },
+  {
+    "text": "Iran to Comply with OPEC Output Quotas. NEW DELHI Reuters Iran, OPEC s second biggest producer, will comply with the cartel s decision to curb excess output and pump crude oil at its official quota, an official said on Wednesday.",
+    "mention": "OPEC",
+    "correct": true, 
+    "note": "El nombre completo es Organization of the Petroleum Exporting Countries, pero se usa el acrónimo."
+  },
+  {
+    "text": "Iran to Comply with OPEC Output Quotas. NEW DELHI Reuters Iran, OPEC s second biggest producer, will comply with the cartel s decision to curb excess output and pump crude oil at its official quota, an official said on Wednesday.",
+    "mention": "NEW DELHI Reuters Iran",
+    "correct": true
+  },
+  {
+    "text": "S P Lowers Merck Debt Rating Amid Vioxx Concern. A third major debt ratings agency has stripped Merck 38 Co. of its top credit grade, lowering the drug maker s classification by three notches amid concerns stemming from its recall of the arthritis drug Vioxx.",
+    "mention": "S P",
+    "correct": true,
+    "note": "Es S&P, se lo toma como correcto."
+  },
+  {
+    "text": "S P Lowers Merck Debt Rating Amid Vioxx Concern. A third major debt ratings agency has stripped Merck 38 Co. of its top credit grade, lowering the drug maker s classification by three notches amid concerns stemming from its recall of the arthritis drug Vioxx.",
+    "mention": "Merck",
+    "correct": true
+  },
+  {
+    "text": "S P Lowers Merck Debt Rating Amid Vioxx Concern. A third major debt ratings agency has stripped Merck 38 Co. of its top credit grade, lowering the drug maker s classification by three notches amid concerns stemming from its recall of the arthritis drug Vioxx.",
+    "mention": "Vioxx",
+    "correct": true
+  },
+  {
+    "text": "S P Lowers Merck Debt Rating Amid Vioxx Concern. A third major debt ratings agency has stripped Merck 38 Co. of its top credit grade, lowering the drug maker s classification by three notches amid concerns stemming from its recall of the arthritis drug Vioxx.",
+    "mention": "Merck 38 Co.",
+    "correct": true,
+    "note": "Es Merck Co., se lo toma como correcto."
+  },
+  {
+    "text": "EADS Board Still Mulling New Airbus Jet. The board of European Aeronautic Defence and Space Co. met Monday to consider plans to launch a new Airbus passenger jet that would rival Boeing Co.",
+    "mention": "EADS Board",
+    "correct": true,
+    "note": "Es EADS, se lo toma como correcto."
+  },
+  {
+    "text": "EADS Board Still Mulling New Airbus Jet. The board of European Aeronautic Defence and Space Co. met Monday to consider plans to launch a new Airbus passenger jet that would rival Boeing Co.",
+    "mention": "European Aeronautic Defence and Space Co",
+    "correct": true
+  },
+  {
+    "text": "EADS Board Still Mulling New Airbus Jet. The board of European Aeronautic Defence and Space Co. met Monday to consider plans to launch a new Airbus passenger jet that would rival Boeing Co.",
+    "mention": "Boeing Co",
+    "correct": true
+  },
+  {
+    "text": "Sell Starbucks . Comparable sales growth in August was a little lighter than expected, causing a sell off. That doesn t mean sell.",
+    "mention": "Starbucks",
+    "correct": true
+  },
+  {
+    "text": "Office Depot Cuts Outlook. Office Depot Inc. lowered its earnings expectations for the third quarter and for the year, citing lower sales because of hurricane disruptions and soft European business. The price of its stock fell more than 7 percent on the news.",
+    "mention": "Office Depot",
+    "correct": true
+  },
+  {
+    "text": "Office Depot Cuts Outlook. Office Depot Inc. lowered its earnings expectations for the third quarter and for the year, citing lower sales because of hurricane disruptions and soft European business. The price of its stock fell more than 7 percent on the news.",
+    "mention": "Out",
+    "correct": false
+  },
+  {
+    "text": "Office Depot Cuts Outlook. Office Depot Inc. lowered its earnings expectations for the third quarter and for the year, citing lower sales because of hurricane disruptions and soft European business. The price of its stock fell more than 7 percent on the news.",
+    "mention": "Office Depot Inc",
+    "correct": true
+  },
+  {
+    "text": "Before the Bell Marsh and La Jolla drop, Delta gains. Shares of Marsh amp McLennan Cos. Inc. MMC.N Quote, Profile, Research fell 6 percent before the bell Friday, extending their slide a day after the insurance broker was targeted in a fraud suit by New York 39 s attorney general.",
+    "mention": "Bell Marsh",
+    "correct": true
+  },
+  {
+    "text": "Before the Bell Marsh and La Jolla drop, Delta gains. Shares of Marsh amp McLennan Cos. Inc. MMC.N Quote, Profile, Research fell 6 percent before the bell Friday, extending their slide a day after the insurance broker was targeted in a fraud suit by New York 39 s attorney general.",
+    "mention": "La Jolla",
+    "correct": true
+  },
+  {
+    "text": "Before the Bell Marsh and La Jolla drop, Delta gains. Shares of Marsh amp McLennan Cos. Inc. MMC.N Quote, Profile, Research fell 6 percent before the bell Friday, extending their slide a day after the insurance broker was targeted in a fraud suit by New York 39 s attorney general.",
+    "mention": "Delta",
+    "correct": true
+  },
+  {
+    "text": "Before the Bell Marsh and La Jolla drop, Delta gains. Shares of Marsh amp McLennan Cos. Inc. MMC.N Quote, Profile, Research fell 6 percent before the bell Friday, extending their slide a day after the insurance broker was targeted in a fraud suit by New York 39 s attorney general.",
+    "mention": "Marsh",
+    "correct": true
+  },
+  {
+    "text": "Before the Bell Marsh and La Jolla drop, Delta gains. Shares of Marsh amp McLennan Cos. Inc. MMC.N Quote, Profile, Research fell 6 percent before the bell Friday, extending their slide a day after the insurance broker was targeted in a fraud suit by New York 39 s attorney general.",
+    "mention": "McLennan Cos. Inc",
+    "correct": true
+  },
+  {
+    "text": "Before the Bell Marsh and La Jolla drop, Delta gains. Shares of Marsh amp McLennan Cos. Inc. MMC.N Quote, Profile, Research fell 6 percent before the bell Friday, extending their slide a day after the insurance broker was targeted in a fraud suit by New York 39 s attorney general.",
+    "mention": "MMC",
+    "correct": true
+  },
+  {
+    "text": "Before the Bell Marsh and La Jolla drop, Delta gains. Shares of Marsh amp McLennan Cos. Inc. MMC.N Quote, Profile, Research fell 6 percent before the bell Friday, extending their slide a day after the insurance broker was targeted in a fraud suit by New York 39 s attorney general.",
+    "mention": "Profile, Research",
+    "correct": false
+  },
+  {
+    "text": "EU Wants Windows Cleaned of DRM. The acquisition by Microsoft and Time Warner of a company with a significant portfolio of patents covering digital rights management technologies generates scrutiny by European antitrust regulators. The main focus of the investigation Microsoft. By Wendy M. Grossman.",
+    "mention": "EU",
+    "correct": true,
+    "note": "Corregido: es la Unión Europea (organización), no Estados Unidos."
+  },
+  {
+    "text": "EU Wants Windows Cleaned of DRM. The acquisition by Microsoft and Time Warner of a company with a significant portfolio of patents covering digital rights management technologies generates scrutiny by European antitrust regulators. The main focus of the investigation Microsoft. By Wendy M. Grossman.",
+    "mention": "Microsoft",
+    "correct": true
+  },
+  {
+    "text": "EU Wants Windows Cleaned of DRM. The acquisition by Microsoft and Time Warner of a company with a significant portfolio of patents covering digital rights management technologies generates scrutiny by European antitrust regulators. The main focus of the investigation Microsoft. By Wendy M. Grossman.",
+    "mention": "Time Warner",
+    "correct": true
+  },
+  {
+    "text": "Bankers lose US extradition fight. A TEAM of NatWest investment bankers, the 39 Enron Three 39 , today lost their fight to avoid extradition to the United States to stand trial on fraud charges.",
+    "mention": "NatWest",
+    "correct": true
+  },
+  {
+    "text": "Bankers lose US extradition fight. A TEAM of NatWest investment bankers, the 39 Enron Three 39 , today lost their fight to avoid extradition to the United States to stand trial on fraud charges.",
+    "mention": "Enron Three",
+    "correct": false,
+    "note": "Apodo informal del grupo de banqueros, no el nombre de una organización."
+  },
+  {
+    "text": "Harrah 39 s, Caesars looking to sell four casinos. Harrah 39 s Entertainment HET and Caesars Entertainment CZR said Tuesday that they have begun negotiations to sell four casinos, in a move expected to reduce",
+    "mention": "Caesars",
+    "correct": true
+  },
+  {
+    "text": "Harrah 39 s, Caesars looking to sell four casinos. Harrah 39 s Entertainment HET and Caesars Entertainment CZR said Tuesday that they have begun negotiations to sell four casinos, in a move expected to reduce",
+    "mention": "Ha",
+    "correct": false,
+    "note": "Fragmento de 'Harrah's', incompleto."
+  },
+  {
+    "text": "Harrah 39 s, Caesars looking to sell four casinos. Harrah 39 s Entertainment HET and Caesars Entertainment CZR said Tuesday that they have begun negotiations to sell four casinos, in a move expected to reduce",
+    "mention": "Entertainment HET",
+    "correct": true,
+    "note": "Fragmento de 'Harrah's Entertainment HET' (ticker), identificable pese a estar incompleto."
+  },
+  {
+    "text": "Harrah 39 s, Caesars looking to sell four casinos. Harrah 39 s Entertainment HET and Caesars Entertainment CZR said Tuesday that they have begun negotiations to sell four casinos, in a move expected to reduce",
+    "mention": "Caesars Entertainment CZR",
+    "correct": true
+  },
+  {
+    "text": "HSBC said keen on US card operations. HSBC is interested in buying the 3 billion 1.6 billion pound store and credit card operations of US retailer Federated Department Stores FD.",
+    "mention": "HSBC",
+    "correct": true
+  },
+  {
+    "text": "HSBC said keen on US card operations. HSBC is interested in buying the 3 billion 1.6 billion pound store and credit card operations of US retailer Federated Department Stores FD.",
+    "mention": "Federated Department Stores FD",
+    "correct": true
+  },
+  {
+    "text": "Yen Cuts Losses But Oil Threat Persists. TOKYO Reuters The yen recouped some of its losses against the dollar and the euro on Wednesday, but traders said it would likely weaken further if oil prices keep striking record highs.",
+    "mention": "TOKYO Reuters",
+    "correct": true
+  },
+  {
+    "text": "Fleet Bank to lay off workers. Hundreds of branch employees at Fleet Bank, one of the largest banks in Philadelphia and now part of Bank of America, are being laid off Wednesday across the Northeast.",
+    "mention": "Fleet Bank",
+    "correct": true
+  },
+  {
+    "text": "Fleet Bank to lay off workers. Hundreds of branch employees at Fleet Bank, one of the largest banks in Philadelphia and now part of Bank of America, are being laid off Wednesday across the Northeast.",
+    "mention": "Bank of America",
+    "correct": true
+  },
+  {
+    "text": "High Court Puts Limit On Lender Liability. The Supreme Court overturned a five figure damage award for an auto dealer s alleged loan scam, ruling that a federal appeals court had wrongly interpreted a federal fair credit law when it upheld the award last year.",
+    "mention": "High",
+    "correct": false,
+    "note": "Fragmento de 'High Court', incompleto."
+  },
+  {
+    "text": "High Court Puts Limit On Lender Liability. The Supreme Court overturned a five figure damage award for an auto dealer s alleged loan scam, ruling that a federal appeals court had wrongly interpreted a federal fair credit law when it upheld the award last year.",
+    "mention": "Supreme Court",
+    "correct": true
+  },
+  {
+    "text": "Workers muse Uniteds future. United Airlines union leaders huddled Friday to decide how to respond after the company signaled its intent to impose an additional 725 million in labor cuts and eliminate traditional pension plans.",
+    "mention": "United",
+    "correct": false,
+    "note": "Fragmento de 'United Airlines', ambiguo y truncado."
+  },
+  {
+    "text": "Workers muse Uniteds future. United Airlines union leaders huddled Friday to decide how to respond after the company signaled its intent to impose an additional 725 million in labor cuts and eliminate traditional pension plans.",
+    "mention": "United Airlines",
+    "correct": true
+  },
+  {
+    "text": "Lazard files long awaited 850m IPO plan. Investment bank Lazard filed yesterday for its long awaited initial public offering, asking to sell up to 850 million in stock.",
+    "mention": "Lazard",
+    "correct": true
+  },
+  {
+    "text": "Computer Associates to Cut 800 Jobs. NEW YORK Reuters Software maker Computer Associates CA.Non Wednesday said it would cut 800 jobs, or 5 percent of its work force, in one of its biggest cost cutting efforts amid weaker demand and falling prices for software and services.",
+    "mention": "Computer Associates",
+    "correct": true
+  },
+  {
+    "text": "Computer Associates to Cut 800 Jobs. NEW YORK Reuters Software maker Computer Associates CA.Non Wednesday said it would cut 800 jobs, or 5 percent of its work force, in one of its biggest cost cutting efforts amid weaker demand and falling prices for software and services.",
+    "mention": "NEW YOR",
+    "correct": false,
+    "note": "Ciudad (fragmento incompleto de 'New York'), no es una organización."
+  },
+  {
+    "text": "Computer Associates to Cut 800 Jobs. NEW YORK Reuters Software maker Computer Associates CA.Non Wednesday said it would cut 800 jobs, or 5 percent of its work force, in one of its biggest cost cutting efforts amid weaker demand and falling prices for software and services.",
+    "mention": "Reuters Software",
+    "correct": true,
+    "note": "Se refiere a Reuters (agencia) más una palabra suelta."
+  },
+  {
+    "text": "Computer Associates to Cut 800 Jobs. NEW YORK Reuters Software maker Computer Associates CA.Non Wednesday said it would cut 800 jobs, or 5 percent of its work force, in one of its biggest cost cutting efforts amid weaker demand and falling prices for software and services.",
+    "mention": "Computer Associates CA",
+    "correct": true
+  },
+  {
+    "text": "Dollar Slips Vs Yen as U.S. Data Awaited. TOKYO Reuters The dollar edged down against the yen on Monday, extending losses made after a decline in U.S. producer prices led investors to question whether the Federal Reserve would raise interest rates in September and beyond.",
+    "mention": "U. S. Data",
+    "correct": false,
+    "note": "No es una entidad, es una frase descriptiva."
+  },
+  {
+    "text": "Dollar Slips Vs Yen as U.S. Data Awaited. TOKYO Reuters The dollar edged down against the yen on Monday, extending losses made after a decline in U.S. producer prices led investors to question whether the Federal Reserve would raise interest rates in September and beyond.",
+    "mention": "TOKYO Reuters",
+    "correct": true
+  },
+  {
+    "text": "Dollar Slips Vs Yen as U.S. Data Awaited. TOKYO Reuters The dollar edged down against the yen on Monday, extending losses made after a decline in U.S. producer prices led investors to question whether the Federal Reserve would raise interest rates in September and beyond.",
+    "mention": "Federal Reserve",
+    "correct": true
+  },
+  {
+    "text": "Smithfield Foods Reports Higher Profit. Smithfield Foods Inc. SFD.N Quote, Profile, Research , the largest US hog and pork producer, on Tuesday reported higher fiscal second quarter profit due to strong hog prices and the acquisition last year of Farmland Foods.",
+    "mention": "Smithfield Foods Reports",
+    "correct": false,
+    "note": "Incompleto, incluye 'Reports' del título. Debería ser 'Smithfield Foods'."
+  },
+  {
+    "text": "Smithfield Foods Reports Higher Profit. Smithfield Foods Inc. SFD.N Quote, Profile, Research , the largest US hog and pork producer, on Tuesday reported higher fiscal second quarter profit due to strong hog prices and the acquisition last year of Farmland Foods.",
+    "mention": "Smithfield Foods Inc",
+    "correct": true
+  },
+  {
+    "text": "Smithfield Foods Reports Higher Profit. Smithfield Foods Inc. SFD.N Quote, Profile, Research , the largest US hog and pork producer, on Tuesday reported higher fiscal second quarter profit due to strong hog prices and the acquisition last year of Farmland Foods.",
+    "mention": "SFD",
+    "correct": true,
+    "note": "Ticker de Smithfield Foods, identificable."
+  },
+  {
+    "text": "Smithfield Foods Reports Higher Profit. Smithfield Foods Inc. SFD.N Quote, Profile, Research , the largest US hog and pork producer, on Tuesday reported higher fiscal second quarter profit due to strong hog prices and the acquisition last year of Farmland Foods.",
+    "mention": "N",
+    "correct": false,
+    "note": "Fragmento sin sentido (parte del ticker SFD.N)."
+  },
+  {
+    "text": "Smithfield Foods Reports Higher Profit. Smithfield Foods Inc. SFD.N Quote, Profile, Research , the largest US hog and pork producer, on Tuesday reported higher fiscal second quarter profit due to strong hog prices and the acquisition last year of Farmland Foods.",
+    "mention": "Research",
+    "correct": false,
+    "note": "Palabra genérica ('Quote, Profile, Research'), no es una entidad."
+  },
+  {
+    "text": "Smithfield Foods Reports Higher Profit. Smithfield Foods Inc. SFD.N Quote, Profile, Research , the largest US hog and pork producer, on Tuesday reported higher fiscal second quarter profit due to strong hog prices and the acquisition last year of Farmland Foods.",
+    "mention": "Farmland Foods",
+    "correct": true
+  },
+  {
+    "text": "Settlement in DuPont Water Suit. DuPont has agreed to settle a class action lawsuit in which West Virginia residents accused the company of having contaminated local water supplies with an important chemical used to make Teflon products.",
+    "mention": "DuPont Water Suit",
+    "correct": false,
+    "note": "Incompleto, incluye palabras del título. Debería ser 'DuPont'."
+  },
+  {
+    "text": "Settlement in DuPont Water Suit. DuPont has agreed to settle a class action lawsuit in which West Virginia residents accused the company of having contaminated local water supplies with an important chemical used to make Teflon products.",
+    "mention": "DuPont",
+    "correct": true
+  },
+  {
+    "text": "Settlement in DuPont Water Suit. DuPont has agreed to settle a class action lawsuit in which West Virginia residents accused the company of having contaminated local water supplies with an important chemical used to make Teflon products.",
+    "mention": "##f",
+    "correct": false,
+    "note": "artefacto de subtoken (fusión incompleta) — auto-marcado"
+  },
+  {
+    "text": "J amp J to buy Guidant for 25.4 billion. Johnson amp Johnson said Wednesday night that it would acquire Indianapolis based medical device manufacturer Guidant Corp. for 25.4 billion.",
+    "mention": "J",
+    "correct": false,
+    "note": "Fragmento de 'Johnson & Johnson', incompleto."
+  },
+  {
+    "text": "J amp J to buy Guidant for 25.4 billion. Johnson amp Johnson said Wednesday night that it would acquire Indianapolis based medical device manufacturer Guidant Corp. for 25.4 billion.",
+    "mention": "Guidant",
+    "correct": true
+  },
+  {
+    "text": "J amp J to buy Guidant for 25.4 billion. Johnson amp Johnson said Wednesday night that it would acquire Indianapolis based medical device manufacturer Guidant Corp. for 25.4 billion.",
+    "mention": "Johnson",
+    "correct": false,
+    "note": "Fragmento de 'Johnson & Johnson' (falta la segunda 'Johnson'), ambiguo."
+  },
+  {
+    "text": "J amp J to buy Guidant for 25.4 billion. Johnson amp Johnson said Wednesday night that it would acquire Indianapolis based medical device manufacturer Guidant Corp. for 25.4 billion.",
+    "mention": "Guidant Corp",
+    "correct": true
+  },
+  {
+    "text": "MergerTalk U.S. Distress Funds Eye Germany. NEW YORK Reuters German banks, looking to put bad investments behind them, are hanging For Sale signs on billions of euros in distressed loans in a move that s attracting major U.S. vulture funds.",
+    "mention": "##T",
+    "correct": false,
+    "note": "artefacto de subtoken (fusión incompleta) — auto-marcado"
+  },
+  {
+    "text": "MergerTalk U.S. Distress Funds Eye Germany. NEW YORK Reuters German banks, looking to put bad investments behind them, are hanging For Sale signs on billions of euros in distressed loans in a move that s attracting major U.S. vulture funds.",
+    "mention": "U",
+    "correct": false,
+    "note": "Fragmento sin sentido."
+  },
+  {
+    "text": "MergerTalk U.S. Distress Funds Eye Germany. NEW YORK Reuters German banks, looking to put bad investments behind them, are hanging For Sale signs on billions of euros in distressed loans in a move that s attracting major U.S. vulture funds.",
+    "mention": ". Distress Funds Eye Germany",
+    "correct": false,
+    "note": "No es una entidad, es parte del título."
+  },
+  {
+    "text": "MergerTalk U.S. Distress Funds Eye Germany. NEW YORK Reuters German banks, looking to put bad investments behind them, are hanging For Sale signs on billions of euros in distressed loans in a move that s attracting major U.S. vulture funds.",
+    "mention": "NEW YORK Reuters",
+    "correct": true
+  },
+  {
+    "text": "MergerTalk U.S. Distress Funds Eye Germany. NEW YORK Reuters German banks, looking to put bad investments behind them, are hanging For Sale signs on billions of euros in distressed loans in a move that s attracting major U.S. vulture funds.",
+    "mention": "Sale",
+    "correct": false,
+    "note": "Palabra genérica ('For Sale signs'), no es una entidad."
+  },
+  {
+    "text": "U.S. Stocks Close Higher as Crude Falls. By Megan Davies NEW YORK Reuters U.S. blue chips closed at two monthhighs on Tuesday as a fall in oil prices eased concerns thathigh energy costs would hurt corporate profits, but there wassome caution as investors awaited a speech by Federal ReserveChairman Alan Greenspan on Wednesday.",
+    "mention": "U.",
+    "correct": false,
+    "note": "Fragmento sin sentido."
+  },
+  {
+    "text": "U.S. Stocks Close Higher as Crude Falls. By Megan Davies NEW YORK Reuters U.S. blue chips closed at two monthhighs on Tuesday as a fall in oil prices eased concerns thathigh energy costs would hurt corporate profits, but there wassome caution as investors awaited a speech by Federal ReserveChairman Alan Greenspan on Wednesday.",
+    "mention": ".",
+    "correct": false,
+    "note": "Signo de puntuación, no es una entidad."
+  },
+  {
+    "text": "U.S. Stocks Close Higher as Crude Falls. By Megan Davies NEW YORK Reuters U.S. blue chips closed at two monthhighs on Tuesday as a fall in oil prices eased concerns thathigh energy costs would hurt corporate profits, but there wassome caution as investors awaited a speech by Federal ReserveChairman Alan Greenspan on Wednesday.",
+    "mention": "Close",
+    "correct": false,
+    "note": "Palabra genérica ('Stocks Close Higher'), no es una entidad."
+  },
+  {
+    "text": "U.S. Stocks Close Higher as Crude Falls. By Megan Davies NEW YORK Reuters U.S. blue chips closed at two monthhighs on Tuesday as a fall in oil prices eased concerns thathigh energy costs would hurt corporate profits, but there wassome caution as investors awaited a speech by Federal ReserveChairman Alan Greenspan on Wednesday.",
+    "mention": "NEW YORK Reuters",
+    "correct": true
+  },
+  {
+    "text": "U.S. Stocks Close Higher as Crude Falls. By Megan Davies NEW YORK Reuters U.S. blue chips closed at two monthhighs on Tuesday as a fall in oil prices eased concerns thathigh energy costs would hurt corporate profits, but there wassome caution as investors awaited a speech by Federal ReserveChairman Alan Greenspan on Wednesday.",
+    "mention": "Federal ReserveChai",
+    "correct": false,
+    "note": "Fragmento cortado, debería ser 'Federal Reserve Chairman'."
+  },
+  {
+    "text": "Studies confirm findings Clinic from 3 years ago. Three years after cardiologists at the Cleveland Clinic warned of the dangers of the popular arthritis drug Vioxx, subsequent studies have found that the medication puts patients at greater risk of heart attacks and strokes.",
+    "mention": "Cleveland Clinic",
+    "correct": true
+  },
+  {
+    "text": "Studies confirm findings Clinic from 3 years ago. Three years after cardiologists at the Cleveland Clinic warned of the dangers of the popular arthritis drug Vioxx, subsequent studies have found that the medication puts patients at greater risk of heart attacks and strokes.",
+    "mention": "V",
+    "correct": false,
+    "note": "Fragmento sin sentido (de 'Vioxx')."
+  },
+  {
+    "text": "Studies confirm findings Clinic from 3 years ago. Three years after cardiologists at the Cleveland Clinic warned of the dangers of the popular arthritis drug Vioxx, subsequent studies have found that the medication puts patients at greater risk of heart attacks and strokes.",
+    "mention": "##xx",
+    "correct": false,
+    "note": "artefacto de subtoken (fusión incompleta) — auto-marcado"
+  },
+  {
+    "text": "Absa and Barclays close to deal. South Africa s biggest retail bank says it is close to announcing a deal for Barclays to take a majority stake in its business.",
+    "mention": "A",
+    "correct": false,
+    "note": "Fragmento de 'Absa', incompleto."
+  },
+  {
+    "text": "Absa and Barclays close to deal. South Africa s biggest retail bank says it is close to announcing a deal for Barclays to take a majority stake in its business.",
+    "mention": "##bsa",
+    "correct": false,
+    "note": "artefacto de subtoken (fusión incompleta) — auto-marcado"
+  },
+  {
+    "text": "Absa and Barclays close to deal. South Africa s biggest retail bank says it is close to announcing a deal for Barclays to take a majority stake in its business.",
+    "mention": "Barclays",
+    "correct": true
+  },
+  {
+    "text": "Salvation Army seeks to overcome Target ban. The Salvation Army started its annual holiday fund raising campaign Tuesday with a 85,000 hole in the kettle. That 39 s how much the charity estimates it collected in kettles in front of Target stores last year.",
+    "mention": "Salvation Army",
+    "correct": true
+  },
+  {
+    "text": "Salvation Army seeks to overcome Target ban. The Salvation Army started its annual holiday fund raising campaign Tuesday with a 85,000 hole in the kettle. That 39 s how much the charity estimates it collected in kettles in front of Target stores last year.",
+    "mention": "Target",
+    "correct": true,
+    "note": "Cadena de retail (Target Corporation), entidad válida."
+  },
+  {
+    "text": "Asian Stocks Fall in US, Led by Technology Shares HDFC Drops. Asian stocks fell in US trading after Xilinx Inc. and Altera Corp., the largest makers of programmable computer chips, cut their sales forecasts.",
+    "mention": "Asian",
+    "correct": false,
+    "note": "No es una entidad, es un gentilicio."
+  },
+  {
+    "text": "Asian Stocks Fall in US, Led by Technology Shares HDFC Drops. Asian stocks fell in US trading after Xilinx Inc. and Altera Corp., the largest makers of programmable computer chips, cut their sales forecasts.",
+    "mention": "Technology Share",
+    "correct": false,
+    "note": "Frase genérica, no es una entidad."
+  },
+  {
+    "text": "Asian Stocks Fall in US, Led by Technology Shares HDFC Drops. Asian stocks fell in US trading after Xilinx Inc. and Altera Corp., the largest makers of programmable computer chips, cut their sales forecasts.",
+    "mention": "HDFC",
+    "correct": true
+  },
+  {
+    "text": "Asian Stocks Fall in US, Led by Technology Shares HDFC Drops. Asian stocks fell in US trading after Xilinx Inc. and Altera Corp., the largest makers of programmable computer chips, cut their sales forecasts.",
+    "mention": "Xilinx Inc",
+    "correct": true
+  },
+  {
+    "text": "Asian Stocks Fall in US, Led by Technology Shares HDFC Drops. Asian stocks fell in US trading after Xilinx Inc. and Altera Corp., the largest makers of programmable computer chips, cut their sales forecasts.",
+    "mention": "Altera Corp",
+    "correct": true
+  },
+  {
+    "text": "U.S. Treasuries on Firm Footing Reuters . Reuters U.S. Treasury prices were higher on Friday, cementing gains made the previous day, in the face of growing speculation that the pace of U.S. interest rate hikes could slow.",
+    "mention": "U. S. Treasuries",
+    "correct": false,
+    "note": "Instrumento financiero (bonos), no una organización."
+  },
+  {
+    "text": "U.S. Treasuries on Firm Footing Reuters . Reuters U.S. Treasury prices were higher on Friday, cementing gains made the previous day, in the face of growing speculation that the pace of U.S. interest rate hikes could slow.",
+    "mention": "Fi",
+    "correct": false,
+    "note": "Fragmento de 'Firm', sin sentido."
+  },
+  {
+    "text": "U.S. Treasuries on Firm Footing Reuters . Reuters U.S. Treasury prices were higher on Friday, cementing gains made the previous day, in the face of growing speculation that the pace of U.S. interest rate hikes could slow.",
+    "mention": "Foot",
+    "correct": false,
+    "note": "Fragmento de 'Footing', sin sentido."
+  },
+  {
+    "text": "U.S. Treasuries on Firm Footing Reuters . Reuters U.S. Treasury prices were higher on Friday, cementing gains made the previous day, in the face of growing speculation that the pace of U.S. interest rate hikes could slow.",
+    "mention": "Reuters",
+    "correct": true
+  },
+  {
+    "text": "U.S. Treasuries on Firm Footing Reuters . Reuters U.S. Treasury prices were higher on Friday, cementing gains made the previous day, in the face of growing speculation that the pace of U.S. interest rate hikes could slow.",
+    "mention": "U. S. Treasury",
+    "correct": true,
+    "note": "Corregido: es el Departamento del Tesoro de EE.UU., una organización (distinto de 'U.S. Treasuries', que son los bonos y no una organización)."
+  },
+  {
+    "text": "Global Markets Optimism Lifts Stocks. LONDON Reuters Optimism about company earnings and continued global economic strength boosted European and Asian shares, hurt bonds, and laid the grounds for a strong Wall Street opening on Monday.",
+    "mention": "Global Markets",
+    "correct": false,
+    "note": "Frase genérica, no una organización específica."
+  },
+  {
+    "text": "Global Markets Optimism Lifts Stocks. LONDON Reuters Optimism about company earnings and continued global economic strength boosted European and Asian shares, hurt bonds, and laid the grounds for a strong Wall Street opening on Monday.",
+    "mention": "LON",
+    "correct": false,
+    "note": "Fragmento de 'LONDON' (ciudad), incompleto y no es una organización."
+  },
+  {
+    "text": "Global Markets Optimism Lifts Stocks. LONDON Reuters Optimism about company earnings and continued global economic strength boosted European and Asian shares, hurt bonds, and laid the grounds for a strong Wall Street opening on Monday.",
+    "mention": "##ON",
+    "correct": false,
+    "note": "artefacto de subtoken (fusión incompleta) — auto-marcado"
+  },
+  {
+    "text": "Global Markets Optimism Lifts Stocks. LONDON Reuters Optimism about company earnings and continued global economic strength boosted European and Asian shares, hurt bonds, and laid the grounds for a strong Wall Street opening on Monday.",
+    "mention": "Reuters",
+    "correct": true
+  },
+  {
+    "text": "Circuit City Sales Trail Estimates. Circuit City Stores Inc. CC.N Quote, Profile, Research on Tuesday reported a 2.9 percent gain in quarterly same store sales but its growth lagged estimates due to a calendar shift and reduced spending through August.",
+    "mention": "Circuit City Sales Trail",
+    "correct": false,
+    "note": "Incompleto, incluye palabras del título. Debería ser 'Circuit City'."
+  },
+  {
+    "text": "Circuit City Sales Trail Estimates. Circuit City Stores Inc. CC.N Quote, Profile, Research on Tuesday reported a 2.9 percent gain in quarterly same store sales but its growth lagged estimates due to a calendar shift and reduced spending through August.",
+    "mention": "Circuit City Stores Inc",
+    "correct": true
+  },
+  {
+    "text": "Circuit City Sales Trail Estimates. Circuit City Stores Inc. CC.N Quote, Profile, Research on Tuesday reported a 2.9 percent gain in quarterly same store sales but its growth lagged estimates due to a calendar shift and reduced spending through August.",
+    "mention": "CC",
+    "correct": true,
+    "note": "Ticker de Circuit City, identificable."
+  },
+  {
+    "text": "Circuit City Sales Trail Estimates. Circuit City Stores Inc. CC.N Quote, Profile, Research on Tuesday reported a 2.9 percent gain in quarterly same store sales but its growth lagged estimates due to a calendar shift and reduced spending through August.",
+    "mention": "N",
+    "correct": false,
+    "note": "Fragmento sin sentido (parte del ticker CC.N)."
+  },
+  {
+    "text": "Circuit City Sales Trail Estimates. Circuit City Stores Inc. CC.N Quote, Profile, Research on Tuesday reported a 2.9 percent gain in quarterly same store sales but its growth lagged estimates due to a calendar shift and reduced spending through August.",
+    "mention": "on Tuesday",
+    "correct": false,
+    "note": "No es una entidad."
+  },
+  {
+    "text": "Update 1 Kellogg Appoints Jenness As Its New CEO. Kellogg Co., the nation 39 s largest cereal maker, appointed a board member with decades of branding experience to succeed chairman and chief executive Carlos Gutierrez, a dynamic leader who guided the maker of Pop Tarts, Frosted Flakes and Cheeze It",
+    "mention": "Kellogg",
+    "correct": true
+  },
+  {
+    "text": "Update 1 Kellogg Appoints Jenness As Its New CEO. Kellogg Co., the nation 39 s largest cereal maker, appointed a board member with decades of branding experience to succeed chairman and chief executive Carlos Gutierrez, a dynamic leader who guided the maker of Pop Tarts, Frosted Flakes and Cheeze It",
+    "mention": "Jenness",
+    "correct": true,
+    "note": "Persona (nueva CEO de Kellogg), relevante para el sentimiento hacia la marca."
+  },
+  {
+    "text": "Update 1 Kellogg Appoints Jenness As Its New CEO. Kellogg Co., the nation 39 s largest cereal maker, appointed a board member with decades of branding experience to succeed chairman and chief executive Carlos Gutierrez, a dynamic leader who guided the maker of Pop Tarts, Frosted Flakes and Cheeze It",
+    "mention": "Its",
+    "correct": false,
+    "note": "Pronombre, no es una entidad."
+  },
+  {
+    "text": "Update 1 Kellogg Appoints Jenness As Its New CEO. Kellogg Co., the nation 39 s largest cereal maker, appointed a board member with decades of branding experience to succeed chairman and chief executive Carlos Gutierrez, a dynamic leader who guided the maker of Pop Tarts, Frosted Flakes and Cheeze It",
+    "mention": "Kellogg Co.",
+    "correct": true
+  },
+  {
+    "text": "Update 1 Kellogg Appoints Jenness As Its New CEO. Kellogg Co., the nation 39 s largest cereal maker, appointed a board member with decades of branding experience to succeed chairman and chief executive Carlos Gutierrez, a dynamic leader who guided the maker of Pop Tarts, Frosted Flakes and Cheeze It",
+    "mention": "Frosted Flakes",
+    "correct": true
+  },
+  {
+    "text": "Update 1 Kellogg Appoints Jenness As Its New CEO. Kellogg Co., the nation 39 s largest cereal maker, appointed a board member with decades of branding experience to succeed chairman and chief executive Carlos Gutierrez, a dynamic leader who guided the maker of Pop Tarts, Frosted Flakes and Cheeze It",
+    "mention": "Cheeze It",
+    "correct": false,
+    "note": "Mismo caso que 'Frosted Flakes': producto, no organización."
+  },
+  {
+    "text": "SEC May Delay Reviews. A Securities and Exchange Commission official yesterday signaled that the agency may grant foreign companies whose stock trades on U.S. exchanges a brief delay to comply with a controversial accounting reform.",
+    "mention": "SEC",
+    "correct": true,
+    "note": "Corregido: es una organización (Securities and Exchange Commission), no un país."
+  },
+  {
+    "text": "SEC May Delay Reviews. A Securities and Exchange Commission official yesterday signaled that the agency may grant foreign companies whose stock trades on U.S. exchanges a brief delay to comply with a controversial accounting reform.",
+    "mention": "Securities and Exchange Commission",
+    "correct": true
+  },
+  {
+    "text": "Stocks Open Higher After CPI, HP Earnings. NEW YORK Reuters U.S. stocks opened higher on Wednesday after news that core inflation rose only slightly more than expected last month. Strong earnings from computer maker Hewlett Packard Co. HPQ.N and a major retail merger also lifted Wall Street s mood.",
+    "mention": "HP E",
+    "correct": false,
+    "note": "Incompleto ('HP Earnings' cortado), no identifica una organización con claridad."
+  },
+  {
+    "text": "Stocks Open Higher After CPI, HP Earnings. NEW YORK Reuters U.S. stocks opened higher on Wednesday after news that core inflation rose only slightly more than expected last month. Strong earnings from computer maker Hewlett Packard Co. HPQ.N and a major retail merger also lifted Wall Street s mood.",
+    "mention": "NEW YORK Reuters",
+    "correct": true
+  },
+  {
+    "text": "Stocks Open Higher After CPI, HP Earnings. NEW YORK Reuters U.S. stocks opened higher on Wednesday after news that core inflation rose only slightly more than expected last month. Strong earnings from computer maker Hewlett Packard Co. HPQ.N and a major retail merger also lifted Wall Street s mood.",
+    "mention": "Hewlett Packard Co",
+    "correct": true
+  },
+  {
+    "text": "Stocks Open Higher After CPI, HP Earnings. NEW YORK Reuters U.S. stocks opened higher on Wednesday after news that core inflation rose only slightly more than expected last month. Strong earnings from computer maker Hewlett Packard Co. HPQ.N and a major retail merger also lifted Wall Street s mood.",
+    "mention": "HPQ",
+    "correct": true,
+    "note": "Ticker de Hewlett-Packard, identificable."
+  },
+  {
+    "text": "Stocks Open Higher After CPI, HP Earnings. NEW YORK Reuters U.S. stocks opened higher on Wednesday after news that core inflation rose only slightly more than expected last month. Strong earnings from computer maker Hewlett Packard Co. HPQ.N and a major retail merger also lifted Wall Street s mood.",
+    "mention": "N",
+    "correct": false,
+    "note": "Fragmento sin sentido (parte del ticker HPQ.N)."
+  },
+  {
+    "text": "Toys 39 R 39 Us gains after Q2 profit swing. CHICAGO CBS.MW Toys quot R quot Us said Monday it made money in the fiscal second quarter, in contrast to the prior year 39 s loss, thanks in part to a 200 million income tax reversal.",
+    "mention": "Toys 39 R 39 Us",
+    "correct": true,
+    "note": "Es 'Toys R Us'; los '39' son artefactos de codificación de comillas simples."
+  },
+  {
+    "text": "Toys 39 R 39 Us gains after Q2 profit swing. CHICAGO CBS.MW Toys quot R quot Us said Monday it made money in the fiscal second quarter, in contrast to the prior year 39 s loss, thanks in part to a 200 million income tax reversal.",
+    "mention": "CHICAGO CBS",
+    "correct": false,
+    "note": "'CHICAGO' es ciudad; 'CBS.MW' es un sistema de cotización, no identifica una organización con claridad en este fragmento."
+  },
+  {
+    "text": "Toys 39 R 39 Us gains after Q2 profit swing. CHICAGO CBS.MW Toys quot R quot Us said Monday it made money in the fiscal second quarter, in contrast to the prior year 39 s loss, thanks in part to a 200 million income tax reversal.",
+    "mention": "MW Toys",
+    "correct": false,
+    "note": "Fragmento mal delimitado, mezcla 'MW' (MarketWatch) con 'Toys'."
+  },
+  {
+    "text": "Toys 39 R 39 Us gains after Q2 profit swing. CHICAGO CBS.MW Toys quot R quot Us said Monday it made money in the fiscal second quarter, in contrast to the prior year 39 s loss, thanks in part to a 200 million income tax reversal.",
+    "mention": "R",
+    "correct": false,
+    "note": "Fragmento de 'Toys R Us', sin sentido aislado."
+  },
+  {
+    "text": "Toys 39 R 39 Us gains after Q2 profit swing. CHICAGO CBS.MW Toys quot R quot Us said Monday it made money in the fiscal second quarter, in contrast to the prior year 39 s loss, thanks in part to a 200 million income tax reversal.",
+    "mention": "Us",
+    "correct": false,
+    "note": "Fragmento de 'Toys R Us', sin sentido aislado (coincide con el pronombre 'us')."
+  },
+  {
+    "text": "Oil inventory rise less than forecast. NEW YORK CNN Money US stockpiles of crude oil rose by 1.1 million barrels last week, the government reported Wednesday, coming in at half of what analysts had expected.",
+    "mention": "##W",
+    "correct": false,
+    "note": "artefacto de subtoken (fusión incompleta) — auto-marcado"
+  },
+  {
+    "text": "Oil inventory rise less than forecast. NEW YORK CNN Money US stockpiles of crude oil rose by 1.1 million barrels last week, the government reported Wednesday, coming in at half of what analysts had expected.",
+    "mention": "##K",
+    "correct": false,
+    "note": "artefacto de subtoken (fusión incompleta) — auto-marcado"
+  },
+  {
+    "text": "Oil inventory rise less than forecast. NEW YORK CNN Money US stockpiles of crude oil rose by 1.1 million barrels last week, the government reported Wednesday, coming in at half of what analysts had expected.",
+    "mention": "CNN Money US",
+    "correct": true,
+    "note": "Es 'CNN Money' (sección financiera de CNN); 'US' es ruido de delimitación pero la entidad principal es identificable."
+  },
+  {
+    "text": "Google Slashes IPO s Size. NEW YORK Reuters Google Inc. slashed the size of its closely watched initial public offering nearly in half to less than 2 billion on Wednesday, splashing cold water on what has been touted as the hottest Internet IPO in years.",
+    "mention": "Google Slashes IPO",
+    "correct": false,
+    "note": "Incompleto, incluye palabras del título. Debería ser 'Google'."
+  },
+  {
+    "text": "Google Slashes IPO s Size. NEW YORK Reuters Google Inc. slashed the size of its closely watched initial public offering nearly in half to less than 2 billion on Wednesday, splashing cold water on what has been touted as the hottest Internet IPO in years.",
+    "mention": "##W YORK",
+    "correct": false,
+    "note": "artefacto de subtoken (fusión incompleta) — auto-marcado"
+  },
+  {
+    "text": "Google Slashes IPO s Size. NEW YORK Reuters Google Inc. slashed the size of its closely watched initial public offering nearly in half to less than 2 billion on Wednesday, splashing cold water on what has been touted as the hottest Internet IPO in years.",
+    "mention": "Reuters Google Inc",
+    "correct": true
+  },
+  {
+    "text": "Fannie Mae now target of formal SEC inquiry. Mortgage giant Fannie Mae is now the target of a formal inquiry by the Securities and Exchange Commission over its accounting practices, the company said in a regulatory filing yesterday.",
+    "mention": "Fannie Mae",
+    "correct": true
+  },
+  {
+    "text": "Fannie Mae now target of formal SEC inquiry. Mortgage giant Fannie Mae is now the target of a formal inquiry by the Securities and Exchange Commission over its accounting practices, the company said in a regulatory filing yesterday.",
+    "mention": "SEC",
+    "correct": true,
+    "note": "Corregido: es una organización (Securities and Exchange Commission), no un país."
+  },
+  {
+    "text": "Fannie Mae now target of formal SEC inquiry. Mortgage giant Fannie Mae is now the target of a formal inquiry by the Securities and Exchange Commission over its accounting practices, the company said in a regulatory filing yesterday.",
+    "mention": "Securities and Exchange Commission",
+    "correct": true
+  },
+  {
+    "text": "WPP Wins Bidding for Grey, Beating Havas, Hellman Update3 . WPP Group Plc, the world 39 s second largest marketing and advertising company, said it won the bidding for Grey Global Group Inc.",
+    "mention": "WPP",
+    "correct": true
+  },
+  {
+    "text": "WPP Wins Bidding for Grey, Beating Havas, Hellman Update3 . WPP Group Plc, the world 39 s second largest marketing and advertising company, said it won the bidding for Grey Global Group Inc.",
+    "mention": "Grey",
+    "correct": true,
+    "note": "Es 'Grey Global Group', identificable por su nombre corto usual."
+  },
+  {
+    "text": "WPP Wins Bidding for Grey, Beating Havas, Hellman Update3 . WPP Group Plc, the world 39 s second largest marketing and advertising company, said it won the bidding for Grey Global Group Inc.",
+    "mention": "Ha",
+    "correct": false,
+    "note": "Fragmento de 'Havas', incompleto."
+  },
+  {
+    "text": "WPP Wins Bidding for Grey, Beating Havas, Hellman Update3 . WPP Group Plc, the world 39 s second largest marketing and advertising company, said it won the bidding for Grey Global Group Inc.",
+    "mention": "Hellman",
+    "correct": true
+  },
+  {
+    "text": "WPP Wins Bidding for Grey, Beating Havas, Hellman Update3 . WPP Group Plc, the world 39 s second largest marketing and advertising company, said it won the bidding for Grey Global Group Inc.",
+    "mention": "WPP Group Plc",
+    "correct": true
+  },
+  {
+    "text": "WPP Wins Bidding for Grey, Beating Havas, Hellman Update3 . WPP Group Plc, the world 39 s second largest marketing and advertising company, said it won the bidding for Grey Global Group Inc.",
+    "mention": "Grey Global Group Inc",
+    "correct": true
+  },
+  {
+    "text": "U.S. Stocks Gain as Oil Falls. NEW YORK Reuters U.S. stocks closed higher on Monday after a drop in oil prices eased worries about high energy costs, although disappointing earnings from diversified manufacturer 3M Co.MMM.N curbed gains on the blue chip Dow.",
+    "mention": "U.",
+    "correct": false,
+    "note": "Fragmento sin sentido."
+  },
+  {
+    "text": "U.S. Stocks Gain as Oil Falls. NEW YORK Reuters U.S. stocks closed higher on Monday after a drop in oil prices eased worries about high energy costs, although disappointing earnings from diversified manufacturer 3M Co.MMM.N curbed gains on the blue chip Dow.",
+    "mention": "Oil Falls",
+    "correct": false,
+    "note": "Frase genérica del título, no es una entidad."
+  },
+  {
+    "text": "U.S. Stocks Gain as Oil Falls. NEW YORK Reuters U.S. stocks closed higher on Monday after a drop in oil prices eased worries about high energy costs, although disappointing earnings from diversified manufacturer 3M Co.MMM.N curbed gains on the blue chip Dow.",
+    "mention": "NEW YORK Reuters",
+    "correct": true
+  },
+  {
+    "text": "U.S. Stocks Gain as Oil Falls. NEW YORK Reuters U.S. stocks closed higher on Monday after a drop in oil prices eased worries about high energy costs, although disappointing earnings from diversified manufacturer 3M Co.MMM.N curbed gains on the blue chip Dow.",
+    "mention": "3M Co",
+    "correct": true
+  },
+  {
+    "text": "U.S. Stocks Gain as Oil Falls. NEW YORK Reuters U.S. stocks closed higher on Monday after a drop in oil prices eased worries about high energy costs, although disappointing earnings from diversified manufacturer 3M Co.MMM.N curbed gains on the blue chip Dow.",
+    "mention": "MMM. N",
+    "correct": true,
+    "note": "Ticker de 3M, identificable."
+  },
+  {
+    "text": "Update 1 Humana Reports Sharply Higher 3Q Profit. Humana Inc. reported sharply higher third quarter earnings Monday on the strength of broad gains in the health benefit company 39 s commercial and government business.",
+    "mention": "Humana Reports",
+    "correct": false,
+    "note": "Incompleto, incluye 'Reports' del título. Debería ser 'Humana'."
+  },
+  {
+    "text": "Update 1 Humana Reports Sharply Higher 3Q Profit. Humana Inc. reported sharply higher third quarter earnings Monday on the strength of broad gains in the health benefit company 39 s commercial and government business.",
+    "mention": "Humana Inc",
+    "correct": true
+  },
+  {
+    "text": "Wal Mart Holds Sales View for September. CHICAGO Reuters Wal Mart Stores Inc. WMT.N, the world s largest retailer, said on Saturday it still anticipates September U.S. sales to be up 2 percent to 4 percent at stores open at least a year.",
+    "mention": "Wal Mart",
+    "correct": true
+  },
+  {
+    "text": "Wal Mart Holds Sales View for September. CHICAGO Reuters Wal Mart Stores Inc. WMT.N, the world s largest retailer, said on Saturday it still anticipates September U.S. sales to be up 2 percent to 4 percent at stores open at least a year.",
+    "mention": "CHICAGO Reuters Wal Mart Stores Inc",
+    "correct": true,
+    "note": "Incluye 'CHICAGO' (ciudad) pero la entidad principal 'Wal Mart Stores Inc' es identificable dentro del fragmento."
+  },
+  {
+    "text": "Wal Mart Holds Sales View for September. CHICAGO Reuters Wal Mart Stores Inc. WMT.N, the world s largest retailer, said on Saturday it still anticipates September U.S. sales to be up 2 percent to 4 percent at stores open at least a year.",
+    "mention": "WMT. N",
+    "correct": true,
+    "note": "Ticker de Wal-Mart, identificable."
+  },
+  {
+    "text": "UPDATE Tabcorp Profit Up, Looks Again At High Rollers. MELBOURNE Dow Jones Fresh from two major acquisitions, Australia 39 s biggest gambling company Tabcorp Ltd. TAH.AU Thursday said annual net profit rose 23 to A 311.",
+    "mention": "Tabcorp",
+    "correct": true
+  },
+  {
+    "text": "UPDATE Tabcorp Profit Up, Looks Again At High Rollers. MELBOURNE Dow Jones Fresh from two major acquisitions, Australia 39 s biggest gambling company Tabcorp Ltd. TAH.AU Thursday said annual net profit rose 23 to A 311.",
+    "mention": "Roller",
+    "correct": false,
+    "note": "Fragmento de 'High Rollers', sin sentido."
+  },
+  {
+    "text": "UPDATE Tabcorp Profit Up, Looks Again At High Rollers. MELBOURNE Dow Jones Fresh from two major acquisitions, Australia 39 s biggest gambling company Tabcorp Ltd. TAH.AU Thursday said annual net profit rose 23 to A 311.",
+    "mention": "Tabcorp Ltd",
+    "correct": true
+  },
+  {
+    "text": "UPDATE Tabcorp Profit Up, Looks Again At High Rollers. MELBOURNE Dow Jones Fresh from two major acquisitions, Australia 39 s biggest gambling company Tabcorp Ltd. TAH.AU Thursday said annual net profit rose 23 to A 311.",
+    "mention": "##H",
+    "correct": false,
+    "note": "artefacto de subtoken (fusión incompleta) — auto-marcado"
+  },
+  {
+    "text": "UPDATE Tabcorp Profit Up, Looks Again At High Rollers. MELBOURNE Dow Jones Fresh from two major acquisitions, Australia 39 s biggest gambling company Tabcorp Ltd. TAH.AU Thursday said annual net profit rose 23 to A 311.",
+    "mention": "AU",
+    "correct": false,
+    "note": "Fragmento del ticker (TAH.AU), sin sentido aislado."
+  },
+  {
+    "text": "JD Power Reportedly Exploring Sale. WESTLAKE VILLAGE JD Power amp Associates, the research firm best known for its surveys of cars and other consumer products, has hired a firm to explore options that could include selling the privately held company, according to newspaper reports.",
+    "mention": "JD Power",
+    "correct": true
+  },
+  {
+    "text": "JD Power Reportedly Exploring Sale. WESTLAKE VILLAGE JD Power amp Associates, the research firm best known for its surveys of cars and other consumer products, has hired a firm to explore options that could include selling the privately held company, according to newspaper reports.",
+    "mention": "##TL",
+    "correct": false,
+    "note": "artefacto de subtoken (fusión incompleta) — auto-marcado"
+  },
+  {
+    "text": "JD Power Reportedly Exploring Sale. WESTLAKE VILLAGE JD Power amp Associates, the research firm best known for its surveys of cars and other consumer products, has hired a firm to explore options that could include selling the privately held company, according to newspaper reports.",
+    "mention": "JD Power amp Associates",
+    "correct": true
+  },
+  {
+    "text": "Microsoft Profit, Revenue Rise Reuters . Reuters Microsoft Corp. on Thursday said its quarterly profit climbed as revenue rose 12 percent, driven by demand for the company s core software products from businesses and higher sales of personal computers and servers.",
+    "mention": "Microsoft Profit",
+    "correct": false,
+    "note": "Incompleto, incluye 'Profit' del título. Debería ser 'Microsoft'."
+  },
+  {
+    "text": "Microsoft Profit, Revenue Rise Reuters . Reuters Microsoft Corp. on Thursday said its quarterly profit climbed as revenue rose 12 percent, driven by demand for the company s core software products from businesses and higher sales of personal computers and servers.",
+    "mention": "Rise Reuters",
+    "correct": false,
+    "note": "Incompleto, incluye 'Rise' del título. Debería ser 'Reuters'."
+  },
+  {
+    "text": "Microsoft Profit, Revenue Rise Reuters . Reuters Microsoft Corp. on Thursday said its quarterly profit climbed as revenue rose 12 percent, driven by demand for the company s core software products from businesses and higher sales of personal computers and servers.",
+    "mention": "Reuters Microsoft Corp",
+    "correct": true
+  },
+  {
+    "text": "Central bank bumps rate. The Bank of Canada rate will hit four per cent by late next year, an economist predicts. OTTAWA The Bank of Canada raised its key policy interest rate yesterday while hinting that this could be the start of a new upward trend in borrowing costs.",
+    "mention": "Bank of Canada",
+    "correct": true
+  },
+  {
+    "text": "Central bank bumps rate. The Bank of Canada rate will hit four per cent by late next year, an economist predicts. OTTAWA The Bank of Canada raised its key policy interest rate yesterday while hinting that this could be the start of a new upward trend in borrowing costs.",
+    "mention": "OTTAWA",
+    "correct": false,
+    "note": "Ciudad, no es una organización."
+  },
+  {
+    "text": "Europe clears Oracle takeover. The European Commission today cleared the way for Oracle Corp. 39 s hostile takeover of PeopleSoft Inc. removing one of the deal 39 s few remaining hurdles.",
+    "mention": "Oracle",
+    "correct": true
+  },
+  {
+    "text": "Europe clears Oracle takeover. The European Commission today cleared the way for Oracle Corp. 39 s hostile takeover of PeopleSoft Inc. removing one of the deal 39 s few remaining hurdles.",
+    "mention": "European Commission",
+    "correct": true
+  },
+  {
+    "text": "Europe clears Oracle takeover. The European Commission today cleared the way for Oracle Corp. 39 s hostile takeover of PeopleSoft Inc. removing one of the deal 39 s few remaining hurdles.",
+    "mention": "Oracle Corp",
+    "correct": true
+  },
+  {
+    "text": "Europe clears Oracle takeover. The European Commission today cleared the way for Oracle Corp. 39 s hostile takeover of PeopleSoft Inc. removing one of the deal 39 s few remaining hurdles.",
+    "mention": "PeopleSoft Inc",
+    "correct": true
+  },
+  {
+    "text": "Q amp A on Cingular AT amp T merger. A Combining the two companies 39 networks should result in clearer calls, fewer dropped calls during peak hours and broader availability of coverage.",
+    "mention": "Cingular",
+    "correct": true
+  },
+  {
+    "text": "GM Workers in Germany Protest Job Cuts a 3rd Day. Just days after it announced deep job cuts in Europe, the General Motors Corporation is battling a wildcat strike at one of its biggest German auto plants, and a threat of wider disruptions.",
+    "mention": "GM Workers in Germany",
+    "correct": false,
+    "note": "Incompleto, incluye 'Workers in Germany' del título. Debería ser 'GM'/'General Motors'."
+  },
+  {
+    "text": "GM Workers in Germany Protest Job Cuts a 3rd Day. Just days after it announced deep job cuts in Europe, the General Motors Corporation is battling a wildcat strike at one of its biggest German auto plants, and a threat of wider disruptions.",
+    "mention": "General Motors Corporation",
+    "correct": true
+  },
+  {
+    "text": "WWE s Customizable PPV. The organization will let fans help call the shots on an upcoming pay per view event.",
+    "mention": "WWE",
+    "correct": true
+  },
+  {
+    "text": "FDA Eases Rules on Drug Manufacturing Reuters . Reuters Drug makers will not need regulatory approval for every change in their manufacturing processes under new guidelines designed to prevent supply disruptions, U.S. health officials said on Wednesday.",
+    "mention": "FDA",
+    "correct": true,
+    "note": "Corregido: es la Food and Drug Administration, una organización (agencia reguladora), no un país."
+  },
+  {
+    "text": "FDA Eases Rules on Drug Manufacturing Reuters . Reuters Drug makers will not need regulatory approval for every change in their manufacturing processes under new guidelines designed to prevent supply disruptions, U.S. health officials said on Wednesday.",
+    "mention": "Drug Manufacturing Reuters",
+    "correct": false,
+    "note": "Incompleto, mezcla frase genérica con 'Reuters'. Debería ser solo 'Reuters'."
+  },
+  {
+    "text": "FDA Eases Rules on Drug Manufacturing Reuters . Reuters Drug makers will not need regulatory approval for every change in their manufacturing processes under new guidelines designed to prevent supply disruptions, U.S. health officials said on Wednesday.",
+    "mention": "Reuters",
+    "correct": true
+  },
+  {
+    "text": "Santander s Abbey bid helps banks. Santander Central Hispano s 8.6bn 15.3bn bid for UK lender Abbey will help create a single regional financial market, the European Union s Mario Monti says.",
+    "mention": "Santander",
+    "correct": true
+  },
+  {
+    "text": "Santander s Abbey bid helps banks. Santander Central Hispano s 8.6bn 15.3bn bid for UK lender Abbey will help create a single regional financial market, the European Union s Mario Monti says.",
+    "mention": "Abbey",
+    "correct": true
+  },
+  {
+    "text": "Santander s Abbey bid helps banks. Santander Central Hispano s 8.6bn 15.3bn bid for UK lender Abbey will help create a single regional financial market, the European Union s Mario Monti says.",
+    "mention": "Santander Central Hispano",
+    "correct": true
+  },
+  {
+    "text": "Santander s Abbey bid helps banks. Santander Central Hispano s 8.6bn 15.3bn bid for UK lender Abbey will help create a single regional financial market, the European Union s Mario Monti says.",
+    "mention": "European Union",
+    "correct": true,
+    "note": "Corregido: es la Unión Europea (organización), no Estados Unidos ni un país."
+  },
+  {
+    "text": "PeopleSoft Ousts Conway From CEO Job. OCTOBER 04, 2004 COMPUTERWORLD The turmoil surrounding PeopleSoft Inc. and the uncertainty about its future both increased another notch on Friday after the software vendor announced that its board had",
+    "mention": "PeopleSoft O",
+    "correct": false,
+    "note": "Incompleto ('PeopleSoft' + inicio de 'Ousts'). Debería ser 'PeopleSoft'."
+  },
+  {
+    "text": "PeopleSoft Ousts Conway From CEO Job. OCTOBER 04, 2004 COMPUTERWORLD The turmoil surrounding PeopleSoft Inc. and the uncertainty about its future both increased another notch on Friday after the software vendor announced that its board had",
+    "mention": "PeopleSoft Inc",
+    "correct": true
+  },
+  {
+    "text": "Stocks End Lower as Insurers, Oil Weigh. NEW YORK Reuters U.S. stocks slid on Thursday after New York Attorney General Eliot Spitzer accused insurance broker Marsh McLennan Cos. MMC.N of fraud, and the fallout hit insurers, including American International Group AIG.N.",
+    "mention": "Wei",
+    "correct": false,
+    "note": "Fragmento de 'Weigh' (del título), sin sentido."
+  },
+  {
+    "text": "Stocks End Lower as Insurers, Oil Weigh. NEW YORK Reuters U.S. stocks slid on Thursday after New York Attorney General Eliot Spitzer accused insurance broker Marsh McLennan Cos. MMC.N of fraud, and the fallout hit insurers, including American International Group AIG.N.",
+    "mention": "NEW YORK Reuters",
+    "correct": true
+  },
+  {
+    "text": "Stocks End Lower as Insurers, Oil Weigh. NEW YORK Reuters U.S. stocks slid on Thursday after New York Attorney General Eliot Spitzer accused insurance broker Marsh McLennan Cos. MMC.N of fraud, and the fallout hit insurers, including American International Group AIG.N.",
+    "mention": "Marsh McLennan Cos",
+    "correct": true
+  },
+  {
+    "text": "Stocks End Lower as Insurers, Oil Weigh. NEW YORK Reuters U.S. stocks slid on Thursday after New York Attorney General Eliot Spitzer accused insurance broker Marsh McLennan Cos. MMC.N of fraud, and the fallout hit insurers, including American International Group AIG.N.",
+    "mention": "MMC. N",
+    "correct": true,
+    "note": "Ticker de Marsh McLennan, identificable."
+  },
+  {
+    "text": "Stocks End Lower as Insurers, Oil Weigh. NEW YORK Reuters U.S. stocks slid on Thursday after New York Attorney General Eliot Spitzer accused insurance broker Marsh McLennan Cos. MMC.N of fraud, and the fallout hit insurers, including American International Group AIG.N.",
+    "mention": "American International Group AIG",
+    "correct": true
+  },
+  {
+    "text": "Stocks End Lower as Insurers, Oil Weigh. NEW YORK Reuters U.S. stocks slid on Thursday after New York Attorney General Eliot Spitzer accused insurance broker Marsh McLennan Cos. MMC.N of fraud, and the fallout hit insurers, including American International Group AIG.N.",
+    "mention": "N",
+    "correct": false,
+    "note": "Fragmento sin sentido (parte del ticker AIG.N)."
+  },
+  {
+    "text": "Stocks Fall on Security, Earnings Worries. US stocks fell in extremely thin volume on Monday as security concerns surrounding the Republican convention in New York and worries about an update from technology bellwether Intel Corp.",
+    "mention": "E",
+    "correct": false,
+    "note": "Fragmento sin sentido (de 'Earnings')."
+  },
+  {
+    "text": "Stocks Fall on Security, Earnings Worries. US stocks fell in extremely thin volume on Monday as security concerns surrounding the Republican convention in New York and worries about an update from technology bellwether Intel Corp.",
+    "mention": "W",
+    "correct": false,
+    "note": "Fragmento sin sentido (de 'Worries')."
+  },
+  {
+    "text": "Stocks Fall on Security, Earnings Worries. US stocks fell in extremely thin volume on Monday as security concerns surrounding the Republican convention in New York and worries about an update from technology bellwether Intel Corp.",
+    "mention": "Intel Corp",
+    "correct": true
+  },
+  {
+    "text": "Court Seen Lifting YUKOS Block Lawyers Reuters . Reuters A U.S. bankruptcy court is likely to revoke its temporary ban on the sale of Russian oil group YUKOS s main production unit, lawyers said on Friday.",
+    "mention": "##UKO",
+    "correct": false,
+    "note": "artefacto de subtoken (fusión incompleta) — auto-marcado"
+  },
+  {
+    "text": "Court Seen Lifting YUKOS Block Lawyers Reuters . Reuters A U.S. bankruptcy court is likely to revoke its temporary ban on the sale of Russian oil group YUKOS s main production unit, lawyers said on Friday.",
+    "mention": "Block Lawyers Reuters",
+    "correct": false,
+    "note": "Incompleto, mezcla palabras del título con 'Reuters'. Debería ser solo 'Reuters'."
+  },
+  {
+    "text": "Court Seen Lifting YUKOS Block Lawyers Reuters . Reuters A U.S. bankruptcy court is likely to revoke its temporary ban on the sale of Russian oil group YUKOS s main production unit, lawyers said on Friday.",
+    "mention": "Reuters",
+    "correct": true
+  },
+  {
+    "text": "Court Seen Lifting YUKOS Block Lawyers Reuters . Reuters A U.S. bankruptcy court is likely to revoke its temporary ban on the sale of Russian oil group YUKOS s main production unit, lawyers said on Friday.",
+    "mention": "YUKOS",
+    "correct": true
+  },
+  {
+    "text": "Bush to tout economic trend in NYC. WASHINGTON CBS.MW Through thick and thin, President Bush has consistently extolled the virtues of lowering taxes to make the economy stronger.",
+    "mention": "WASHINGTON CBS",
+    "correct": false,
+    "note": "'WASHINGTON' es ciudad; 'CBS.MW' es un sistema de cotización, no identifica una organización con claridad."
+  },
+  {
+    "text": "Bush to tout economic trend in NYC. WASHINGTON CBS.MW Through thick and thin, President Bush has consistently extolled the virtues of lowering taxes to make the economy stronger.",
+    "mention": "MW",
+    "correct": false,
+    "note": "Fragmento de 'CBS.MW', aislado no identifica una organización."
+  },
+  {
+    "text": "SunTrust Will Restate First and Second Quarter Earnings. The company has placed chief credit officer Sandra W. Jansky and controller Jorge Arrieta on paid administrative leave until the review is completed.",
+    "mention": "SunTrust",
+    "correct": true
+  },
+  {
+    "text": "Hurricane Ivan Uproots Oil Rigs. NEW YORK Reuters Hurricane Ivan, which left a swath of death and destruction across the Caribbean, wrought havoc on oil drilling operations in the Gulf of Mexico before rampaging across the Florida and Alabama coast on Thursday.",
+    "mention": "Oil Rig",
+    "correct": false,
+    "note": "No es una entidad, son instalaciones petroleras genéricas."
+  },
+  {
+    "text": "Hurricane Ivan Uproots Oil Rigs. NEW YORK Reuters Hurricane Ivan, which left a swath of death and destruction across the Caribbean, wrought havoc on oil drilling operations in the Gulf of Mexico before rampaging across the Florida and Alabama coast on Thursday.",
+    "mention": "NEW YORK Reuters",
+    "correct": true
+  },
+  {
+    "text": "Kimberly Clark Sets Cost Cut Plan. NEW YORK Reuters Kimberly Clark Corp. KMB.N said on Monday it is targeting 400 million to 500 million in cost savings over the next three years and still expects earnings this quarter to meet its previous expectations.",
+    "mention": "Kimberly Clark Sets Cost Cut Plan",
+    "correct": false,
+    "note": "Incompleto, incluye todo el título. Debería ser 'Kimberly Clark'."
+  },
+  {
+    "text": "Kimberly Clark Sets Cost Cut Plan. NEW YORK Reuters Kimberly Clark Corp. KMB.N said on Monday it is targeting 400 million to 500 million in cost savings over the next three years and still expects earnings this quarter to meet its previous expectations.",
+    "mention": "NEW YORK Reuters Kimberly Clark Corp",
+    "correct": true,
+    "note": "Incluye 'NEW YORK Reuters' pero la entidad principal 'Kimberly Clark Corp' es identificable dentro del fragmento."
+  },
+  {
+    "text": "Kimberly Clark Sets Cost Cut Plan. NEW YORK Reuters Kimberly Clark Corp. KMB.N said on Monday it is targeting 400 million to 500 million in cost savings over the next three years and still expects earnings this quarter to meet its previous expectations.",
+    "mention": "KMB. N",
+    "correct": true,
+    "note": "Ticker de Kimberly-Clark, identificable."
+  },
+  {
+    "text": "EU Wants US Clarification on WTO Stance. The EU trade commissioner, Peter Mandelson, has asked US officials for their stance on threatened World Trade Organization action over aid to Airbus.",
+    "mention": "EU",
+    "correct": true,
+    "note": "Corregido: es la Unión Europea (organización), no Estados Unidos."
+  },
+  {
+    "text": "EU Wants US Clarification on WTO Stance. The EU trade commissioner, Peter Mandelson, has asked US officials for their stance on threatened World Trade Organization action over aid to Airbus.",
+    "mention": "World Trade Organization",
+    "correct": true
+  },
+  {
+    "text": "EU Wants US Clarification on WTO Stance. The EU trade commissioner, Peter Mandelson, has asked US officials for their stance on threatened World Trade Organization action over aid to Airbus.",
+    "mention": "Airbus",
+    "correct": true
+  },
+  {
+    "text": "Dollar Plunges on Greenspan Comments. The dollar sank across the board, dropping to multiyear lows against the yen and the euro on Friday, after Federal Reserve Chairman Alan Greenspan said demand for US",
+    "mention": "Greenspan",
+    "correct": true,
+    "note": "Persona (presidente de la Reserva Federal), actor financiero relevante para el sentimiento del mercado."
+  },
+  {
+    "text": "Dollar Plunges on Greenspan Comments. The dollar sank across the board, dropping to multiyear lows against the yen and the euro on Friday, after Federal Reserve Chairman Alan Greenspan said demand for US",
+    "mention": "Federal Reserve",
+    "correct": true
+  },
+  {
+    "text": "Prescription Drugs to Get Electronic IDs. The US Food and Drug Administration on Monday announced an anti counterfeiting initiative that would provide prescription drugs with an electronic fingerprint by outfitting them with tiny chips and antennas.",
+    "mention": "US Food and Drug Administration",
+    "correct": true,
+    "note": "Nombre completo de un organismo regulador — mismo caso que 'Securities and Exchange Commission' (true)."
+  },
+  {
+    "text": "Major PeopleSoft shareholder plans not to tender. Private Capital Management LP, which owns nearly a tenth of hostile takeover target PeopleSoft Inc., PSFT.O Quote, Profile, Research said on Tuesday that it will not tender its shares to Oracle Corp.",
+    "mention": "PeopleSoft",
+    "correct": true
+  },
+  {
+    "text": "Major PeopleSoft shareholder plans not to tender. Private Capital Management LP, which owns nearly a tenth of hostile takeover target PeopleSoft Inc., PSFT.O Quote, Profile, Research said on Tuesday that it will not tender its shares to Oracle Corp.",
+    "mention": "Private Capital Management LP",
+    "correct": true
+  },
+  {
+    "text": "Major PeopleSoft shareholder plans not to tender. Private Capital Management LP, which owns nearly a tenth of hostile takeover target PeopleSoft Inc., PSFT.O Quote, Profile, Research said on Tuesday that it will not tender its shares to Oracle Corp.",
+    "mention": "PeopleSoft Inc",
+    "correct": true
+  },
+  {
+    "text": "Major PeopleSoft shareholder plans not to tender. Private Capital Management LP, which owns nearly a tenth of hostile takeover target PeopleSoft Inc., PSFT.O Quote, Profile, Research said on Tuesday that it will not tender its shares to Oracle Corp.",
+    "mention": "PSFT",
+    "correct": true,
+    "note": "Ticker de PeopleSoft, identificable."
+  },
+  {
+    "text": "Major PeopleSoft shareholder plans not to tender. Private Capital Management LP, which owns nearly a tenth of hostile takeover target PeopleSoft Inc., PSFT.O Quote, Profile, Research said on Tuesday that it will not tender its shares to Oracle Corp.",
+    "mention": "Research",
+    "correct": false,
+    "note": "Palabra genérica ('Quote, Profile, Research'), no es una entidad."
+  },
+  {
+    "text": "Major PeopleSoft shareholder plans not to tender. Private Capital Management LP, which owns nearly a tenth of hostile takeover target PeopleSoft Inc., PSFT.O Quote, Profile, Research said on Tuesday that it will not tender its shares to Oracle Corp.",
+    "mention": "Oracle Corp",
+    "correct": true
+  },
+  {
+    "text": "Schwab Cuts Trading Fees Again, Stock Off. NEW YORK Reuters Charles Schwab Corp. SCH.N the biggest U.S. discount brokerage, on Monday said it would cut trading fees for the second time since June in a bid to outmaneuver rivals amid fierce competition.",
+    "mention": "Schwab",
+    "correct": true
+  },
+  {
+    "text": "Schwab Cuts Trading Fees Again, Stock Off. NEW YORK Reuters Charles Schwab Corp. SCH.N the biggest U.S. discount brokerage, on Monday said it would cut trading fees for the second time since June in a bid to outmaneuver rivals amid fierce competition.",
+    "mention": "NEW YORK Reuters Charles Schwab Corp",
+    "correct": true
+  },
+  {
+    "text": "Schwab Cuts Trading Fees Again, Stock Off. NEW YORK Reuters Charles Schwab Corp. SCH.N the biggest U.S. discount brokerage, on Monday said it would cut trading fees for the second time since June in a bid to outmaneuver rivals amid fierce competition.",
+    "mention": "N",
+    "correct": false,
+    "note": "Fragmento sin sentido (parte del ticker SCH.N)."
+  },
+  {
+    "text": "Red Hat Names CFO After Restatements. NEW YORK Reuters Red Hat Inc. RHAT.O, a Linux software distributor that in July said it would restate three years of financial results, on Thursday named Charles Peters as chief financial officer.",
+    "mention": "Red Hat",
+    "correct": true
+  },
+  {
+    "text": "Red Hat Names CFO After Restatements. NEW YORK Reuters Red Hat Inc. RHAT.O, a Linux software distributor that in July said it would restate three years of financial results, on Thursday named Charles Peters as chief financial officer.",
+    "mention": "NEW YORK",
+    "correct": false,
+    "note": "Ciudad, no es una organización."
+  },
+  {
+    "text": "Red Hat Names CFO After Restatements. NEW YORK Reuters Red Hat Inc. RHAT.O, a Linux software distributor that in July said it would restate three years of financial results, on Thursday named Charles Peters as chief financial officer.",
+    "mention": "Reuters Red Hat Inc",
+    "correct": true
+  },
+  {
+    "text": "Hollywood Wants BitTorrent Dead. The lobbying arm of the film studios files lawsuits against the operators of sites and servers that help users of file sharing networks locate movies and songs. By Xeni Jardin.",
+    "mention": "Hollywood",
+    "correct": false,
+    "note": "Metonimia de la industria del cine, no una organización con nombre propio."
+  },
+  {
+    "text": "PM arrives in the Hague. Prime Minister Manmohan Singh arrived here tonight to participate in the India European Union EU summit during which a proposal for a strategic partnership will be finalised.",
+    "mention": "European Union EU",
+    "correct": true,
+    "note": "Corregido: es la Unión Europea (organización), no Estados Unidos."
+  },
+  {
+    "text": "Europe s New War with America. The EU says competition is bad, especially if it might produce a winner.",
+    "mention": "EU",
+    "correct": true,
+    "note": "Corregido: es la Unión Europea (organización), no Estados Unidos."
+  },
+  {
+    "text": "Analysts want Ambani brothers to come clean on the ownership issue .... Business India Mumbai, Nov 25 A rift between the Ambani brothers who run the country 39 s business conglomerate the Reliance Group today spilled into the board room of power utility Reliance Energy Ltd.",
+    "mention": "Business India Mumbai",
+    "correct": false,
+    "note": "Mezcla el nombre de la publicación ('Business India') con la ciudad ('Mumbai'), no identifica una única organización con claridad."
+  },
+  {
+    "text": "Analysts want Ambani brothers to come clean on the ownership issue .... Business India Mumbai, Nov 25 A rift between the Ambani brothers who run the country 39 s business conglomerate the Reliance Group today spilled into the board room of power utility Reliance Energy Ltd.",
+    "mention": "Reliance Group",
+    "correct": true
+  },
+  {
+    "text": "Analysts want Ambani brothers to come clean on the ownership issue .... Business India Mumbai, Nov 25 A rift between the Ambani brothers who run the country 39 s business conglomerate the Reliance Group today spilled into the board room of power utility Reliance Energy Ltd.",
+    "mention": "Reliance Energy Ltd",
+    "correct": true
+  },
+  {
+    "text": "Drugs Giant to Go Public on All Clinical Trials. British pharmaceuticals giant GlaxoSmithKline today agreed to make public information about all its clinical drug trials following accusations that it misled doctors about the safety of an anti depressant for children.",
+    "mention": "GlaxoSmithKline",
+    "correct": true
+  },
+  {
+    "text": "Deutsche Bank, Thomas Weisel Join Research Settlement. Deutsche Bank DB NYSE news research and Thomas Weisel Partners, two holdouts from last year 39 s so called global settlement involving tainted Wall Street research, have finally reached their own deals with regulators.",
+    "mention": "Deutsche Bank",
+    "correct": true
+  },
+  {
+    "text": "Deutsche Bank, Thomas Weisel Join Research Settlement. Deutsche Bank DB NYSE news research and Thomas Weisel Partners, two holdouts from last year 39 s so called global settlement involving tainted Wall Street research, have finally reached their own deals with regulators.",
+    "mention": "Thomas Weisel Join Research Settlement",
+    "correct": false,
+    "note": "Incompleto, incluye palabras del título. Debería ser 'Thomas Weisel Partners'."
+  },
+  {
+    "text": "Deutsche Bank, Thomas Weisel Join Research Settlement. Deutsche Bank DB NYSE news research and Thomas Weisel Partners, two holdouts from last year 39 s so called global settlement involving tainted Wall Street research, have finally reached their own deals with regulators.",
+    "mention": "Deutsche Bank DB NYSE",
+    "correct": true,
+    "note": "Incluye ticker y bolsa, pero la entidad principal es identificable."
+  },
+  {
+    "text": "Deutsche Bank, Thomas Weisel Join Research Settlement. Deutsche Bank DB NYSE news research and Thomas Weisel Partners, two holdouts from last year 39 s so called global settlement involving tainted Wall Street research, have finally reached their own deals with regulators.",
+    "mention": "Thomas Weisel Partners",
+    "correct": true
+  },
+  {
+    "text": "Firm Requests 39 Success Fee 39 in Enron Case. The firm led by the acting chief executive of Enron asked a bankruptcy judge for a 25 million quot success fee quot for its efforts in shepherding the company through nearly three years under Chapter 11 bankruptcy, a court filing shows.",
+    "mention": "Enron",
+    "correct": true
+  },
+  {
+    "text": "Trade Gap Widens to Record 55.5 Billion. WASHINGTON Reuters The U.S. trade gap widened nearly 9 percent in October to a record 55.5 billion as sky high oil prices helped propel imports into new territory, the government said on Tuesday, while a second report showed industrial output rose in November, as expected.",
+    "mention": "WASHINGTON Reuters",
+    "correct": true
+  },
+  {
+    "text": "Update 3 Jury Begins Deliberating Enron Barge Case. Jurors began deliberating Thursday in the first criminal trial to emerge from Enron Corp. 39 s 2001 collapse. The jury of six men and six women deliberated less than an hour late Thursday after hearing lengthy",
+    "mention": "Enron",
+    "correct": true
+  },
+  {
+    "text": "Update 3 Jury Begins Deliberating Enron Barge Case. Jurors began deliberating Thursday in the first criminal trial to emerge from Enron Corp. 39 s 2001 collapse. The jury of six men and six women deliberated less than an hour late Thursday after hearing lengthy",
+    "mention": "Enron Corp",
+    "correct": true
+  }
+]

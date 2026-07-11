@@ -27,3 +27,7 @@ ipykernel==6.29.5
 # Utilidades
 tqdm==4.67.1
 scikit-learn==1.6.1
+python-dotenv==1.2.2
+
+# Agente LLM (sistema híbrido, ver src/hybrid_agent.py)
+anthropic==0.104.1

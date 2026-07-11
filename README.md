@@ -1,96 +1,117 @@
-# Brand Monitoring: NER + Sentiment Analysis
+# Análisis automático de la cobertura mediática de marcas
 
-Taller de Tesis I — 2026
+NER + clasificación de sentimiento sobre titulares y copetes de noticias digitales.
+
+Taller de Tesis I — Entrega IV — 2026 — Irusta, Milagros
 
 ## Objetivo
 
-Construir y evaluar un pipeline de procesamiento de lenguaje natural para monitoreo de marcas en noticias de negocios, combinando reconocimiento de entidades nombradas (NER) y análisis de sentimiento.
+Construir y evaluar un pipeline de NLP para analizar cómo son mencionadas y con qué tono las organizaciones en noticias de negocios, combinando reconocimiento de entidades nombradas (NER) y clasificación de sentimiento a nivel de oración.
+
+La pregunta central: ¿un modelo de sentimiento especializado en dominio financiero (FinBERT) supera a uno de propósito general (RoBERTa), y puede un sistema híbrido que delega los casos de baja confianza a un agente LLM mejorar aún más el resultado?
+
+## Resultados principales
+
+| Sistema | Macro-F1 | % derivado al LLM |
+|---|---|---|
+| RoBERTa (línea de base) | 0,5429 | — |
+| FinBERT | 0,5491 | — |
+| **Híbrido (τ = 0,80, canónico)** | **0,6021** | **26,3 %** |
+| Híbrido (τ = 0,90, referencia) | 0,6229 | 48,5 % |
+
+- FinBERT no supera de forma sustancial a RoBERTa (Δ = +0,0062); ambos cometen errores complementarios (RoBERTa sobre-predice neutro, FinBERT lo sub-predice).
+- El sistema híbrido sí aporta una mejora consistente (+9,7 % de Macro-F1 sobre FinBERT) derivando solo el 26,3 % de los casos al agente.
+- Ninguna de las dos comparaciones alcanza significancia estadística con el test de McNemar sobre el gold standard actual (RoBERTa vs. FinBERT: p = 0,4996; FinBERT vs. híbrido: p = 0,2266) — los resultados deben leerse como evidencia direccional, no concluyente, dado el tamaño muestral (n = 100).
+- Precisión del NER (`dslim/bert-base-NER`) sobre las 301 menciones ORG detectadas en el gold standard: 0,605 — sensiblemente menor a lo reportado sobre su corpus de entrenamiento (CoNLL-2003), consistente con la degradación de dominio esperable sobre titulares cortos y con ruido tipográfico.
+
+El detalle completo (matrices de confusión, análisis cualitativo de errores, limitaciones) está en el informe de la Entrega IV.
 
 ## Dataset
 
-AG News — categoría **Business** — 30 000 noticias de entrenamiento, 1 900 de test.
+[AG News](https://arxiv.org/abs/1509.01626), categoría **Business** — 30.000 noticias de entrenamiento, 1.900 de test. Cada registro trae solo título (`Title`) y copete (`Description`), no la noticia completa.
 
-**Limitaciones conocidas:**
-- AG News no está diseñado específicamente para marcas; las entidades ORG son de uso general.
-- No incluye etiquetas de publinotas. El filtro de contenido patrocinado es heurístico (press releases, PR Newswire, etc.).
-- El gold standard de evaluación fue anotado manualmente sobre 100 noticias muestreadas aleatoriamente.
+- Tras filtrar publinotas (comunicados de prensa / wire services detectados heurísticamente): **29.931 noticias**.
+- Gold standard de evaluación: **100 oraciones** anotadas manualmente (sentimiento hacia la organización detectada por el NER), construido a partir de oraciones donde el NER ya había detectado al menos una entidad `ORG`.
+- Limitación declarada: posible solapamiento temporal entre AG News (2004–2005) y Financial PhraseBank (datos de entrenamiento de FinBERT), lo que podría inflar artificialmente el desempeño de FinBERT.
 
 ## Pipeline
 
 ```
-AG News → Limpieza + filtro publinotas → NER (ORG) → Sentiment por entidad/oración
+AG News (Business) → filtro de publinotas → NER (ORG) → sentimiento por oración/entidad
 ```
 
-1. **Carga y limpieza** (`load_data.py`) — normalización de texto, filtro de publinotas/contenido patrocinado
-2. **NER** (`ner.py`) — extracción de entidades ORG con `dslim/bert-base-NER` (fine-tuneado sobre CoNLL-2003)
-3. **Sentiment** (`sentiment.py`) — RoBERTa (`cardiffnlp/twitter-roberta-base-sentiment-latest`) y FinBERT (`ProsusAI/finbert`); comparación de modelos
-4. **Sistema híbrido** (`hybrid_agent.py`) — FinBERT decide directo si supera un umbral de confianza; si no, delega a un agente LLM (`claude-haiku-4-5`) que recibe la oración y la entidad y devuelve clasificación + razonamiento
-5. **Evaluación**:
-   - `ner_precision.py` — precisión del NER (ver abajo)
-   - `evaluate.py` — Macro-F1 de RoBERTa / FinBERT / híbrido sobre el gold standard de sentimiento
+1. **Carga y limpieza** (`src/load_data.py`) — normalización de texto y filtro de publinotas.
+2. **NER** (`src/ner.py`) — `dslim/bert-base-NER` (fine-tuneado sobre CoNLL-2003) para detectar menciones `ORG`.
+3. **Sentimiento**, tres sistemas comparados sobre el gold standard (`src/sentiment.py`, `src/hybrid_agent.py`):
+   - **RoBERTa** (`cardiffnlp/twitter-roberta-base-sentiment-latest`) — línea de base genérica.
+   - **FinBERT** (`ProsusAI/finbert`) — especializado en dominio financiero (Financial PhraseBank).
+   - **Híbrido** — FinBERT clasifica directo si su confianza supera un umbral τ; por debajo del umbral, delega la oración y la entidad detectada a un agente LLM (`claude-haiku-4-5`, temperatura 0) que devuelve clasificación + razonamiento explícito.
+4. **Selección del umbral** (`src/hybrid_agent.py::sweep_thresholds`) — barrido empírico τ ∈ {0.50…1.00} sobre el gold standard, reportando Macro-F1 y tasa de derivación al LLM por punto.
+5. **Evaluación** (`src/evaluate.py`, `src/ner_precision.py`, `src/mcnemar_test.py`) — Macro-F1 por sistema y test de McNemar pareado para contrastar diferencias entre sistemas.
 
-## Evaluación
+## Estructura del repositorio
 
-### NER — `ner_precision.py`
+```
+src/            pipeline (carga, NER, sentimiento, agente híbrido, evaluación)
+notebooks/      EDA (eda.ipynb) y análisis final (analysis.ipynb, generado por src/build_notebook.py)
+dataset/        datos + resultados — NO versionado en git (ver Setup)
+requirements.txt
+.env.example    variables de entorno necesarias (API key del agente)
+```
 
-El NER se evalúa aparte del resto porque usa un criterio de anotación distinto (correcto/incorrecto por mención, no una etiqueta de sentimiento).
-
-- **Métrica**: solo **precisión** (no recall). El gold standard de sentimiento (`dataset/gold_standard_sentiment.json`) fue construido filtrando noticias donde el NER *ya había detectado* al menos una ORG (ver `create_gold_standard.py`), por lo que la muestra está sesgada a favor del modelo — calcular recall sobre ella sobreestimaría el desempeño real. Esta es una limitación declarada, no una omisión.
-- **Criterio de anotación**: una mención cuenta como correcta si identifica una entidad real relevante para atribuir sentimiento (incluye personas si actúan como inversoras/ejecutivas), sin penalizar variantes de superficie (ej. "S P" por "S&P"). Cuenta como incorrecta si el span está mal delimitado (nombre cortado/fusionado) o no corresponde a ninguna entidad real.
-- **Flujo**:
-  ```bash
-  python src/ner_precision.py build   # genera dataset/ner_precision_annotation.json (menciones únicas, correct=null)
-  # completar manualmente el campo "correct": true/false de cada mención
-  python src/ner_precision.py eval    # calcula precisión (TP / (TP+FP))
-  ```
-- **Resultado obtenido**: Precisión ≈ 0.60 sobre 301 menciones anotadas — sensiblemente más bajo que el desempeño típico reportado para este modelo sobre CoNLL-2003 (su dominio de entrenamiento: texto de agencia bien formado), lo que sugiere degradación de dominio sobre los titulares telegráficos y con ruido tipográfico de AG News.
-- **Alternativa no elegida**: asumir sin evaluación propia el desempeño reportado por Nasar et al. (2024) sobre CoNLL-2003. Se optó por evaluar empíricamente porque el gold standard de sentimiento ya estaba anotado y el costo marginal de agregar la marca de correcto/incorrecto era bajo.
-
-### Sentiment — `evaluate.py`
-- Comparación **RoBERTa vs. FinBERT vs. sistema híbrido** por Macro-F1 sobre el gold standard de 100 noticias con etiqueta manual (positive / neutral / negative), evaluando el sentimiento hacia la entidad principal de cada oración.
-- El umbral de confianza del sistema híbrido se elige empíricamente: `hybrid_agent.sweep_thresholds()` barre 0.50–1.00 y reporta Macro-F1 y tasa de derivación al LLM por cada valor.
-
-## Decisiones metodológicas
-
-| Decisión | Justificación |
-|---|---|
-| Solo categoría Business | Dominio relevante para análisis de marca; Sci/Tech introduce ruido temático |
-| Filtrar publinotas | Contenido patrocinado tiene sentimiento artificialmente positivo hacia marcas, sesgando el análisis |
-| FinBERT vs. RoBERTa | Permite evaluar si el pre-entrenamiento en texto financiero mejora el rendimiento sobre noticias de negocios |
-| Gold standard manual | AG News no provee etiquetas de entidades ni sentimiento; la evaluación sin anotación propia no es posible |
+Solo `dataset/ag_news/` (el CSV crudo de AG News, ~41 MB) está en `.gitignore` — es un dataset público, reproducible con `unzip.py` (ver Setup). El resto de `dataset/` (gold standard anotado, evaluación del NER, resultados del run canónico y figuras) sí está versionado: son artefactos irreproducibles (anotación manual, llamadas ya pagas al LLM) que respaldan los números citados en el informe.
 
 ## Setup
 
 ```bash
 pip install -r requirements.txt
 python -m spacy download en_core_web_sm
+
+# Datos: descomprimir AG News dentro de dataset/ag_news/
+python dataset/ag_news/unzip.py
+
+# Agente LLM del sistema híbrido: copiar y completar con tu API key de Anthropic
+cp .env.example .env
 ```
 
 ## Uso
 
-```python
-from src.load_data import load_data
-from src.ner import build_ner_pipeline, run_ner
-from src.sentiment import run_sentiment, compare_models
-
-df = load_data("train")                      # carga + filtra publinotas
-ner_pipe = build_ner_pipeline()
-df = run_ner(df.head(500), ner_pipe)         # extrae ORGs
-df = run_sentiment(df)                       # FinBERT + RoBERTa
-compare_models(df)                           # reporte de acuerdo
-```
-
-### Generar y anotar el gold standard de sentimiento
-
 ```bash
-python src/create_gold_standard.py           # → dataset/gold_standard_sentiment.json (100 oraciones con ORG detectada)
-```
+# 1. Generar el gold standard (100 oraciones con ORG detectada, label vacío)
+python src/create_gold_standard.py
+# → completar manualmente el campo "label" (positive / neutral / negative)
 
-Completar manualmente el campo `"label"` (positive / neutral / negative) de cada registro. Luego:
-
-```bash
-python src/ner_precision.py build            # plantilla para anotar precisión del NER (ver sección Evaluación)
+# 2. Precisión del NER sobre el gold standard
+python src/ner_precision.py build   # plantilla de anotación (correct=null)
+# → completar manualmente el campo "correct": true/false
 python src/ner_precision.py eval
 
-python src/evaluate.py                       # Macro-F1 RoBERTa / FinBERT / híbrido
+# 3. Comparación RoBERTa / FinBERT / híbrido + sweep de umbrales
+python src/evaluate.py
+
+# 4. Test de McNemar entre sistemas
+python src/mcnemar_test.py
+
+# 5. Regenerar el notebook de análisis final con los resultados actualizados
+python src/build_notebook.py
 ```
+
+## Decisiones metodológicas
+
+| Decisión | Justificación |
+|---|---|
+| Solo categoría Business | Mayor densidad de menciones de organizaciones comerciales; dominio consistente con FinBERT |
+| Análisis a nivel de oración, no documento | Una misma noticia puede mencionar varias organizaciones con tonos opuestos |
+| Filtrar publinotas | Contenido patrocinado puede sesgar el sentimiento hacia valores positivos artificiales |
+| Umbral del híbrido elegido empíricamente | Evita fijar τ a priori; produce la curva completa rendimiento–costo (Macro-F1 vs. % de llamadas al LLM) |
+| Gold standard manual | AG News no provee etiquetas de entidades ni de sentimiento |
+
+## Limitaciones conocidas
+
+- Gold standard de 100 oraciones, anotado por una sola persona (sin cálculo de concordancia inter-anotador).
+- El NER se evaluó solo en precisión, no en recall (la muestra está condicionada a que ya haya detectado al menos una entidad).
+- El corpus usa título + copete (≈39 palabras en mediana), no la noticia completa — limita el contexto disponible para desambiguar sentimiento.
+- El filtro de publinotas es heurístico y conservador: puede no detectar contenido patrocinado sin marcadores léxicos explícitos.
+- El mecanismo de fallback del híbrido no distingue si la baja confianza de FinBERT se origina en ambigüedad lingüística real o en un error de segmentación del NER (ver casos analizados en el informe).
+
+Detalle completo de resultados, matrices de confusión y discusión en el informe de la Entrega IV.

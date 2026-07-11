@@ -1,0 +1,20 @@
+{
+  "H1_roberta_vs_finbert": {
+    "solo_a": 15,
+    "solo_b": 20,
+    "n_discordantes": 35,
+    "p_value": 0.4996
+  },
+  "H2_finbert_vs_hybrid": {
+    "solo_a": 3,
+    "solo_b": 8,
+    "n_discordantes": 11,
+    "p_value": 0.2266
+  },
+  "extra_roberta_vs_hybrid": {
+    "solo_a": 12,
+    "solo_b": 22,
+    "n_discordantes": 34,
+    "p_value": 0.1214
+  }
+}

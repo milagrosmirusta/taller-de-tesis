@@ -1,0 +1,231 @@
+text,entity,label_true,roberta_pred,finbert_pred,hybrid_pred,hybrid_source,hybrid_reasoning
+Intel growth not up to expectations. Santa Clara Semiconductor giant Intel on Tuesday said its third quarter profit jumped 15 percent from a year ago to 1.9 billion R12.,Intel,negative,neutral,positive,positive,finbert,
+Martha Stewart Appeals Conviction. Lawyers for Martha Stewart told a federal appeals court that she suffered a fundamentally unfair trial at the hands of prosecutors who incorrectly suggested she was accused of insider trading.,Martha,negative,negative,negative,negative,finbert,
+"AWB sells stake in Futuris. The country 39 s grain exporter has been busy again, selling its stake of almost 15 per cent in Elders 39 parent company, Futuris.",AWB,neutral,neutral,positive,neutral,llm,"```json
+{
+  ""label"": ""neutral"",
+  ""reasoning"": ""The sentence reports a factual business transaction (AWB selling its stake in Futuris) without expressing approval, disapproval, or emotional language toward AWB. It is a straightforward news statement of corporate activity.""
+}
+```"
+"Qantas raises fuel surcharge. Qantas Airways has raised its fuel surcharge on domestic and international tickets by 4 and 7, respectively, because of the high price of oil.",Qantas,neutral,neutral,positive,positive,finbert,
+"CNN to shut down its CNNfn network. CNN will shut down its struggling CNNfn financial news network in mid December, giving up its attempt after nine years to compete in a market dominated by CNBC.",CNN,negative,negative,negative,negative,finbert,
+"News Corp. Shareholders Approve US Move Stock to Join S amp P500. News Corp. shareholders approved Rupert Murdoch 39 s plan to move his media company to the US from Australia, making it easier to raise money for expansion and allowing the stock to be",News Corp,neutral,positive,positive,positive,finbert,
+Hewlett Packard 39 s new iPod highlights new product offerings. MIAMI Tech giant Hewlett Packard unveiled its own branded iPod music player as in introduced a revamped lineup of digital consumer products.,Hewlett Packard,positive,positive,positive,positive,llm,"```json
+{
+  ""label"": ""positive"",
+  ""reasoning"": ""The sentence highlights Hewlett Packard's new product offerings and describes them as part of a 'revamped lineup,' which conveys innovation and expansion in their digital consumer products portfolio.""
+}
+```"
+"Wal Mart s successis market driven. The liberal coterie is profiting by writing about the most successful company in this country s history quot How women pay for Wal Mart s success, quot Oct. 31 .",Wal Mart,positive,positive,neutral,positive,llm,"```json
+{
+  ""label"": ""positive"",
+  ""reasoning"": ""The sentence describes Walmart as 'the most successful company in this country's history' and attributes its success to being 'market driven,' which are clearly positive characterizations of the organization.""
+}
+```"
+"SEC Wants More Disclosure for Markets Reuters . Reuters U.S. stock markets would have to disclose executive pay and provide details of their regulatory programs, under new rules proposed by the Securities and Exchange Commission on Tuesday.",SEC,neutral,neutral,neutral,neutral,finbert,
+"Blue Chip Stocks, Bond Prices, Oil Drop. NEW YORK Reuters U.S. blue chips ended lower on Monday as stock investors shrugged off lower oil prices to focus instead on a disappointing sales forecast from Wal Mart Stores, but the cheaper crude sent bond and gold prices lower.",Chip,negative,negative,negative,negative,finbert,
+"Boeing Probe Could Spur Rival Lawsuits. WASHINGTON Reuters A confession by the former No. 2 Air Force arms buyer that she steered contracts to her future employer, Boeing Co. BA.N, could spur legal challenges to old contract awards, legal experts said on Monday.",Boeing Probe,negative,neutral,negative,negative,finbert,
+"Asian Stocks Rise on U.S. Tech Advances. SINGAPORE Reuters Investors bought shares in Asian exporters and electronics firms such as Fujitsu Ltd. on Tuesday, buoyed by a favorable outlook from U.S. technology bellwethers and a slide in oil prices.",Asian Stock,positive,positive,positive,positive,finbert,
+"Surprise drop US wholesale prices is mixed news for economy AFP . AFP A surprise drop in US wholesale prices in August showed inflation apparently in check, but analysts said this was good and bad news for the US economy.",AFP,neutral,neutral,negative,negative,finbert,
+"Forstmann to Buy IMG, Talent Agency for Kate Moss, James Brown. Forstmann Little amp Co., the New York buyout form led by Theodore Forstmann, agreed to buy IMG, the talent agency representing fashion model Kate Moss and soul singer James Brown among",Forstmann,positive,neutral,neutral,positive,llm,"```json
+{
+  ""label"": ""positive"",
+  ""reasoning"": ""The sentence reports that Forstmann Little & Co. successfully agreed to acquire IMG, a major talent agency with prestigious clients like Kate Moss and James Brown, which represents a significant business achievement and expansion for the organization.""
+}
+```"
+"Euro firms on upbeat IFO report. The euro edged higher in European morning trade on Friday as Germanys influential IFO survey beat expectations. The index of business sentiment rose to 96.2 in December, the highest",IFO,positive,positive,positive,positive,finbert,
+"Eurozone finance ministers mull rising euro, stability pact. BRUSSELS AFP Eurozone finance ministers were to focus at a meeting on the rise of the single currency to record levels against the dollar, with swelling deficits also set to share the limelight.",Eurozone,negative,neutral,positive,neutral,llm,"```json
+{
+  ""label"": ""neutral"",
+  ""reasoning"": ""The sentence reports on Eurozone finance ministers discussing currency and deficit issues in a factual, informational manner without expressing approval or disapproval toward the Eurozone organization itself.""
+}
+```"
+"China 39 s Investment in Construction Slips. China 39 s investment in construction and factory equipment, a key growth indicator, slowed slightly in November on lower public spending, but local level investments surged, the government reported Thursday.",Investment in Construction Slips,negative,neutral,negative,negative,finbert,
+"Avon Lowers U.S. Sales Forecast. CHICAGO Reuters Avon Products Inc. AVP.N on Friday posted a 33 percent increase in third quarter profit, but continued concerns over weakness in the United states pushed the stock 7 percent lower.",Avon,negative,neutral,negative,negative,finbert,
+"Sun, Kodak Move Forward After 92 Million Settlement. quot Sun is in this big battle with Microsoft for enterprise commitments, quot Jonathan Eunice, an analyst with the research firm Illuminata, told the E Commerce Times.",Sun,neutral,neutral,positive,positive,llm,"```json
+{
+  ""label"": ""positive"",
+  ""reasoning"": ""The headline emphasizes Sun 'moving forward' after a settlement, and the quote positions Sun as actively competing for enterprise commitments against Microsoft, suggesting competitive strength and market engagement.""
+}
+```"
+"Delta to cut up to 6,900 jobs. CHICAGO Delta Air Lines DAL said Wednesday it plans to eliminate between 6,000 and 6,900 jobs during the next 18 months, implement a 10 across the board pay reduction and reduce employee benefits.",Delta,negative,negative,negative,negative,finbert,
+Final terms detailed on Invesco accord. Colorado Attorney General Ken Salazar on Friday announced final terms of a settlement over abusive trading practices at the defunct Invesco Funds Group and its sister company AIM Investments.,In,neutral,neutral,negative,negative,finbert,
+"A timeline of McDonald 39 s CEOs. December 2002 Jack M. Greenberg retires after four years as chairman and CEO as the company struggles to emerge from a deep, two year slump.",McDonald,negative,negative,negative,negative,llm,"```json
+{
+  ""label"": ""negative"",
+  ""reasoning"": ""The sentence describes McDonald's struggling to emerge from a 'deep, two year slump' during the CEO's tenure, which indicates poor financial performance and operational challenges for the organization.""
+}
+```"
+"Report Housing Industry Set for Trouble. NEW YORK Reuters Homebuilders are set for trouble ahead, with next year s earnings from four of the leading housing companies set to run lower than Wall Street expects, according to a hedge fund manager quoted in the latest edition of Barron s.",Housing Industry,negative,negative,negative,negative,finbert,
+"Referendum confirmed, Chvez looks ahead. CARACAS Venezuelan leader Hugo Chvez urged his foes to accept their defeat and move on yesterday, after an audit of last week 39 s recall referendum confirmed the president 39 s victory.",CARACA,neutral,neutral,positive,positive,llm,"```json
+{
+  ""label"": ""neutral"",
+  ""reasoning"": ""The sentence reports factual information about a referendum outcome in Caracas without expressing positive or negative sentiment toward the organization itself. It is a straightforward news report of political events.""
+}
+```"
+"US Real Estate Investors Eye Mexico. US real estate investors are heading south of the border, putting their money in an array of projects and properties they believe will generate attractive returns from Mexico 39 s growing economy.",US Real Estate Investors Eye Mexico,positive,positive,positive,positive,llm,"```json
+{
+  ""label"": ""positive"",
+  ""reasoning"": ""The sentence portrays US real estate investors in a favorable light, describing their strategic investment decisions in Mexico based on confidence in attractive returns and economic growth, which implies competence and optimism.""
+}
+```"
+"Update 4 Microsoft Judge Calls Surprise Meeting. A European Union judge said Thursday he will continue to take into account testimony from the EU 39 s biggest former allies in its antitrust case against Microsoft, an indication their desertion would not affect the case.",Microsoft,negative,neutral,neutral,positive,llm,"```json
+{
+  ""label"": ""positive"",
+  ""reasoning"": ""The judge's statement that the desertion of EU allies 'would not affect the case' suggests the antitrust case against Microsoft may not be strengthened by their departure, which is favorable news for Microsoft's legal position.""
+}
+```"
+"Hub consumer group joins AFL CIO in AstraZeneca suit. The AFL CIO and a Boston based consumer advocacy group sued AstraZeneca yesterday, accusing the drug manufacturer of deceptively selling doctors and patients on the idea that Nexium, the nation s most heavily advertised prescription drug, is an improved purple pill.",AFL CIO,neutral,negative,negative,negative,finbert,
+"Iran to Comply with OPEC Output Quotas. NEW DELHI Reuters Iran, OPEC s second biggest producer, will comply with the cartel s decision to curb excess output and pump crude oil at its official quota, an official said on Wednesday.",OPEC,positive,neutral,neutral,positive,llm,"```json
+{
+  ""label"": ""positive"",
+  ""reasoning"": ""The sentence reports that Iran, a major OPEC member, will comply with OPEC's output quotas, which demonstrates support for OPEC's cartel decisions and strengthens the organization's ability to enforce production discipline.""
+}
+```"
+"S P Lowers Merck Debt Rating Amid Vioxx Concern. A third major debt ratings agency has stripped Merck 38 Co. of its top credit grade, lowering the drug maker s classification by three notches amid concerns stemming from its recall of the arthritis drug Vioxx.",S P,neutral,negative,negative,negative,finbert,
+EADS Board Still Mulling New Airbus Jet. The board of European Aeronautic Defence and Space Co. met Monday to consider plans to launch a new Airbus passenger jet that would rival Boeing Co.,EADS Board,neutral,neutral,neutral,neutral,finbert,
+"Sell Starbucks . Comparable sales growth in August was a little lighter than expected, causing a sell off. That doesn t mean sell.",Starbucks,negative,negative,neutral,negative,llm,"```json
+{
+  ""label"": ""negative"",
+  ""reasoning"": ""The sentence opens with a direct 'Sell Starbucks' recommendation and cites disappointing comparable sales growth as the reason, indicating negative sentiment toward the organization's performance despite the clarification at the end.""
+}
+```"
+"Office Depot Cuts Outlook. Office Depot Inc. lowered its earnings expectations for the third quarter and for the year, citing lower sales because of hurricane disruptions and soft European business. The price of its stock fell more than 7 percent on the news.",Office Depot,negative,negative,negative,negative,finbert,
+"Before the Bell Marsh and La Jolla drop, Delta gains. Shares of Marsh amp McLennan Cos. Inc. MMC.N Quote, Profile, Research fell 6 percent before the bell Friday, extending their slide a day after the insurance broker was targeted in a fraud suit by New York 39 s attorney general.",Bell Marsh,negative,neutral,negative,negative,finbert,
+EU Wants Windows Cleaned of DRM. The acquisition by Microsoft and Time Warner of a company with a significant portfolio of patents covering digital rights management technologies generates scrutiny by European antitrust regulators. The main focus of the investigation Microsoft. By Wendy M. Grossman.,EU,neutral,neutral,neutral,neutral,finbert,
+"Bankers lose US extradition fight. A TEAM of NatWest investment bankers, the 39 Enron Three 39 , today lost their fight to avoid extradition to the United States to stand trial on fraud charges.",NatWest,negative,negative,negative,negative,finbert,
+"Harrah 39 s, Caesars looking to sell four casinos. Harrah 39 s Entertainment HET and Caesars Entertainment CZR said Tuesday that they have begun negotiations to sell four casinos, in a move expected to reduce",Caesars,neutral,neutral,positive,positive,llm,"```json
+{
+  ""label"": ""neutral"",
+  ""reasoning"": ""The sentence reports a factual business action (casino sales negotiations) without expressing approval or disapproval. Asset sales are neither inherently positive nor negative without additional context about financial impact or strategic implications.""
+}
+```"
+HSBC said keen on US card operations. HSBC is interested in buying the 3 billion 1.6 billion pound store and credit card operations of US retailer Federated Department Stores FD.,HSBC,positive,neutral,neutral,neutral,finbert,
+"Yen Cuts Losses But Oil Threat Persists. TOKYO Reuters The yen recouped some of its losses against the dollar and the euro on Wednesday, but traders said it would likely weaken further if oil prices keep striking record highs.",TOKYO Reuters,neutral,neutral,negative,positive,llm,"```json
+{
+  ""label"": ""neutral"",
+  ""reasoning"": ""The sentence is a factual news report about yen and oil price movements. TOKYO Reuters is simply the news source/dateline, not the subject of sentiment evaluation, and the content is objective market reporting without positive or negative tone toward the organization.""
+}
+```"
+"Fleet Bank to lay off workers. Hundreds of branch employees at Fleet Bank, one of the largest banks in Philadelphia and now part of Bank of America, are being laid off Wednesday across the Northeast.",Fleet Bank,negative,negative,negative,negative,finbert,
+Workers muse Uniteds future. United Airlines union leaders huddled Friday to decide how to respond after the company signaled its intent to impose an additional 725 million in labor cuts and eliminate traditional pension plans.,United,neutral,negative,negative,negative,finbert,
+"Lazard files long awaited 850m IPO plan. Investment bank Lazard filed yesterday for its long awaited initial public offering, asking to sell up to 850 million in stock.",Lazard,positive,neutral,neutral,neutral,finbert,
+"Computer Associates to Cut 800 Jobs. NEW YORK Reuters Software maker Computer Associates CA.Non Wednesday said it would cut 800 jobs, or 5 percent of its work force, in one of its biggest cost cutting efforts amid weaker demand and falling prices for software and services.",Computer Associates,negative,negative,negative,negative,finbert,
+"Dollar Slips Vs Yen as U.S. Data Awaited. TOKYO Reuters The dollar edged down against the yen on Monday, extending losses made after a decline in U.S. producer prices led investors to question whether the Federal Reserve would raise interest rates in September and beyond.",U. S. Data,negative,neutral,negative,negative,finbert,
+"Smithfield Foods Reports Higher Profit. Smithfield Foods Inc. SFD.N Quote, Profile, Research , the largest US hog and pork producer, on Tuesday reported higher fiscal second quarter profit due to strong hog prices and the acquisition last year of Farmland Foods.",Smithfield Foods Reports,positive,positive,positive,positive,finbert,
+Settlement in DuPont Water Suit. DuPont has agreed to settle a class action lawsuit in which West Virginia residents accused the company of having contaminated local water supplies with an important chemical used to make Teflon products.,DuPont Water Suit,negative,negative,negative,negative,llm,"```json
+{
+  ""label"": ""negative"",
+  ""reasoning"": ""The sentence describes DuPont settling a lawsuit for contaminating water supplies with chemicals, which reflects legal liability and environmental harm caused by the company's operations.""
+}
+```"
+J amp J to buy Guidant for 25.4 billion. Johnson amp Johnson said Wednesday night that it would acquire Indianapolis based medical device manufacturer Guidant Corp. for 25.4 billion.,J,positive,neutral,neutral,neutral,finbert,
+"MergerTalk U.S. Distress Funds Eye Germany. NEW YORK Reuters German banks, looking to put bad investments behind them, are hanging For Sale signs on billions of euros in distressed loans in a move that s attracting major U.S. vulture funds.",##T,negative,neutral,negative,neutral,llm,"```json
+{
+  ""label"": ""neutral"",
+  ""reasoning"": ""The sentence discusses German banks selling distressed loans to U.S. funds as a general market activity. There is no specific mention of ##T or any evaluative tone toward it; the content is factual reporting on financial market movements.""
+}
+```"
+"U.S. Stocks Close Higher as Crude Falls. By Megan Davies NEW YORK Reuters U.S. blue chips closed at two monthhighs on Tuesday as a fall in oil prices eased concerns thathigh energy costs would hurt corporate profits, but there wassome caution as investors awaited a speech by Federal ReserveChairman Alan Greenspan on Wednesday.",U.,positive,neutral,negative,neutral,llm,"```json
+{
+  ""label"": ""neutral"",
+  ""reasoning"": ""The sentence discusses U.S. stock market performance and economic conditions but does not express sentiment toward the U.S. as an organization. It reports factual market movements and economic factors in a journalistic, objective manner.""
+}
+```"
+"Studies confirm findings Clinic from 3 years ago. Three years after cardiologists at the Cleveland Clinic warned of the dangers of the popular arthritis drug Vioxx, subsequent studies have found that the medication puts patients at greater risk of heart attacks and strokes.",Cleveland Clinic,negative,negative,positive,positive,llm,"```json
+{
+  ""label"": ""positive"",
+  ""reasoning"": ""The sentence credits Cleveland Clinic cardiologists with early, accurate warnings about Vioxx dangers that were later confirmed by subsequent studies, portraying them as prescient and responsible in protecting patient safety.""
+}
+```"
+Absa and Barclays close to deal. South Africa s biggest retail bank says it is close to announcing a deal for Barclays to take a majority stake in its business.,A,positive,neutral,neutral,neutral,finbert,
+"Salvation Army seeks to overcome Target ban. The Salvation Army started its annual holiday fund raising campaign Tuesday with a 85,000 hole in the kettle. That 39 s how much the charity estimates it collected in kettles in front of Target stores last year.",Salvation Army,negative,neutral,neutral,neutral,finbert,
+"Asian Stocks Fall in US, Led by Technology Shares HDFC Drops. Asian stocks fell in US trading after Xilinx Inc. and Altera Corp., the largest makers of programmable computer chips, cut their sales forecasts.",Asian,negative,negative,negative,negative,finbert,
+"U.S. Treasuries on Firm Footing Reuters . Reuters U.S. Treasury prices were higher on Friday, cementing gains made the previous day, in the face of growing speculation that the pace of U.S. interest rate hikes could slow.",U. S. Treasuries,positive,neutral,positive,positive,finbert,
+"Global Markets Optimism Lifts Stocks. LONDON Reuters Optimism about company earnings and continued global economic strength boosted European and Asian shares, hurt bonds, and laid the grounds for a strong Wall Street opening on Monday.",Global Markets,positive,positive,positive,positive,finbert,
+"Circuit City Sales Trail Estimates. Circuit City Stores Inc. CC.N Quote, Profile, Research on Tuesday reported a 2.9 percent gain in quarterly same store sales but its growth lagged estimates due to a calendar shift and reduced spending through August.",Circuit City Sales Trail,negative,neutral,negative,positive,llm,"```json
+{
+  ""label"": ""negative"",
+  ""reasoning"": ""The sentence reports that Circuit City's sales growth 'lagged estimates,' indicating underperformance relative to expectations. While the 2.9% gain itself is positive, the emphasis on missing targets and the explanatory factors (calendar shift, reduced spending) frame this as disappointing news for the organization.""
+}
+```"
+"Update 1 Kellogg Appoints Jenness As Its New CEO. Kellogg Co., the nation 39 s largest cereal maker, appointed a board member with decades of branding experience to succeed chairman and chief executive Carlos Gutierrez, a dynamic leader who guided the maker of Pop Tarts, Frosted Flakes and Cheeze It",Kellogg,neutral,positive,neutral,neutral,finbert,
+SEC May Delay Reviews. A Securities and Exchange Commission official yesterday signaled that the agency may grant foreign companies whose stock trades on U.S. exchanges a brief delay to comply with a controversial accounting reform.,SEC,neutral,neutral,negative,negative,finbert,
+"Stocks Open Higher After CPI, HP Earnings. NEW YORK Reuters U.S. stocks opened higher on Wednesday after news that core inflation rose only slightly more than expected last month. Strong earnings from computer maker Hewlett Packard Co. HPQ.N and a major retail merger also lifted Wall Street s mood.",HP E,positive,positive,positive,positive,finbert,
+"Toys 39 R 39 Us gains after Q2 profit swing. CHICAGO CBS.MW Toys quot R quot Us said Monday it made money in the fiscal second quarter, in contrast to the prior year 39 s loss, thanks in part to a 200 million income tax reversal.",Toys 39 R 39 Us,positive,positive,positive,positive,finbert,
+"Oil inventory rise less than forecast. NEW YORK CNN Money US stockpiles of crude oil rose by 1.1 million barrels last week, the government reported Wednesday, coming in at half of what analysts had expected.",##W,neutral,neutral,positive,positive,finbert,
+"Google Slashes IPO s Size. NEW YORK Reuters Google Inc. slashed the size of its closely watched initial public offering nearly in half to less than 2 billion on Wednesday, splashing cold water on what has been touted as the hottest Internet IPO in years.",Google Slashes IPO,negative,neutral,negative,negative,finbert,
+"Fannie Mae now target of formal SEC inquiry. Mortgage giant Fannie Mae is now the target of a formal inquiry by the Securities and Exchange Commission over its accounting practices, the company said in a regulatory filing yesterday.",Fannie Mae,negative,neutral,negative,negative,llm,"```json
+{
+  ""label"": ""negative"",
+  ""reasoning"": ""The sentence reports that Fannie Mae is the target of a formal SEC inquiry into accounting practices, which is an adverse regulatory action that raises concerns about the company's financial integrity and compliance.""
+}
+```"
+"WPP Wins Bidding for Grey, Beating Havas, Hellman Update3 . WPP Group Plc, the world 39 s second largest marketing and advertising company, said it won the bidding for Grey Global Group Inc.",WPP,positive,neutral,positive,positive,finbert,
+"U.S. Stocks Gain as Oil Falls. NEW YORK Reuters U.S. stocks closed higher on Monday after a drop in oil prices eased worries about high energy costs, although disappointing earnings from diversified manufacturer 3M Co.MMM.N curbed gains on the blue chip Dow.",U.,positive,neutral,positive,neutral,llm,"```json
+{
+  ""label"": ""neutral"",
+  ""reasoning"": ""The sentence does not evaluate or comment on 'U' (which appears to be an incomplete or unclear organization reference). The text discusses U.S. stocks generally and mentions 3M specifically, but contains no sentiment-bearing information about an organization named 'U'.""
+}
+```"
+Update 1 Humana Reports Sharply Higher 3Q Profit. Humana Inc. reported sharply higher third quarter earnings Monday on the strength of broad gains in the health benefit company 39 s commercial and government business.,Humana Reports,positive,positive,positive,positive,finbert,
+"Wal Mart Holds Sales View for September. CHICAGO Reuters Wal Mart Stores Inc. WMT.N, the world s largest retailer, said on Saturday it still anticipates September U.S. sales to be up 2 percent to 4 percent at stores open at least a year.",Wal Mart,positive,neutral,positive,positive,finbert,
+"UPDATE Tabcorp Profit Up, Looks Again At High Rollers. MELBOURNE Dow Jones Fresh from two major acquisitions, Australia 39 s biggest gambling company Tabcorp Ltd. TAH.AU Thursday said annual net profit rose 23 to A 311.",Tabcorp,positive,positive,positive,positive,finbert,
+"JD Power Reportedly Exploring Sale. WESTLAKE VILLAGE JD Power amp Associates, the research firm best known for its surveys of cars and other consumer products, has hired a firm to explore options that could include selling the privately held company, according to newspaper reports.",JD Power,neutral,neutral,neutral,neutral,finbert,
+"Microsoft Profit, Revenue Rise Reuters . Reuters Microsoft Corp. on Thursday said its quarterly profit climbed as revenue rose 12 percent, driven by demand for the company s core software products from businesses and higher sales of personal computers and servers.",Microsoft Profit,positive,positive,positive,positive,finbert,
+"Central bank bumps rate. The Bank of Canada rate will hit four per cent by late next year, an economist predicts. OTTAWA The Bank of Canada raised its key policy interest rate yesterday while hinting that this could be the start of a new upward trend in borrowing costs.",Bank of Canada,neutral,neutral,positive,positive,finbert,
+Europe clears Oracle takeover. The European Commission today cleared the way for Oracle Corp. 39 s hostile takeover of PeopleSoft Inc. removing one of the deal 39 s few remaining hurdles.,Oracle,positive,neutral,neutral,positive,llm,"```json
+{
+  ""label"": ""positive"",
+  ""reasoning"": ""The sentence reports that European regulatory approval was granted for Oracle's takeover, which removes a significant obstacle to the deal. This regulatory clearance is favorable news for Oracle's acquisition strategy.""
+}
+```"
+"Q amp A on Cingular AT amp T merger. A Combining the two companies 39 networks should result in clearer calls, fewer dropped calls during peak hours and broader availability of coverage.",Cingular,positive,neutral,positive,positive,finbert,
+"GM Workers in Germany Protest Job Cuts a 3rd Day. Just days after it announced deep job cuts in Europe, the General Motors Corporation is battling a wildcat strike at one of its biggest German auto plants, and a threat of wider disruptions.",GM Workers in Germany,negative,negative,negative,negative,finbert,
+WWE s Customizable PPV. The organization will let fans help call the shots on an upcoming pay per view event.,WWE,positive,neutral,neutral,neutral,finbert,
+"FDA Eases Rules on Drug Manufacturing Reuters . Reuters Drug makers will not need regulatory approval for every change in their manufacturing processes under new guidelines designed to prevent supply disruptions, U.S. health officials said on Wednesday.",FDA,positive,neutral,negative,positive,llm,"```json
+{
+  ""label"": ""positive"",
+  ""reasoning"": ""The FDA is portrayed as taking a proactive, beneficial action by easing regulatory burdens to prevent drug supply disruptions, which demonstrates responsiveness to industry needs and public health concerns.""
+}
+```"
+"Santander s Abbey bid helps banks. Santander Central Hispano s 8.6bn 15.3bn bid for UK lender Abbey will help create a single regional financial market, the European Union s Mario Monti says.",Santander,positive,neutral,positive,positive,finbert,
+"PeopleSoft Ousts Conway From CEO Job. OCTOBER 04, 2004 COMPUTERWORLD The turmoil surrounding PeopleSoft Inc. and the uncertainty about its future both increased another notch on Friday after the software vendor announced that its board had",PeopleSoft O,negative,neutral,positive,positive,finbert,
+"Stocks End Lower as Insurers, Oil Weigh. NEW YORK Reuters U.S. stocks slid on Thursday after New York Attorney General Eliot Spitzer accused insurance broker Marsh McLennan Cos. MMC.N of fraud, and the fallout hit insurers, including American International Group AIG.N.",Wei,negative,negative,negative,negative,finbert,
+"Stocks Fall on Security, Earnings Worries. US stocks fell in extremely thin volume on Monday as security concerns surrounding the Republican convention in New York and worries about an update from technology bellwether Intel Corp.",E,negative,negative,negative,negative,finbert,
+"Court Seen Lifting YUKOS Block Lawyers Reuters . Reuters A U.S. bankruptcy court is likely to revoke its temporary ban on the sale of Russian oil group YUKOS s main production unit, lawyers said on Friday.",##UKO,positive,neutral,negative,negative,finbert,
+"Bush to tout economic trend in NYC. WASHINGTON CBS.MW Through thick and thin, President Bush has consistently extolled the virtues of lowering taxes to make the economy stronger.",WASHINGTON CBS,positive,positive,positive,positive,finbert,
+SunTrust Will Restate First and Second Quarter Earnings. The company has placed chief credit officer Sandra W. Jansky and controller Jorge Arrieta on paid administrative leave until the review is completed.,SunTrust,negative,neutral,negative,negative,finbert,
+"Hurricane Ivan Uproots Oil Rigs. NEW YORK Reuters Hurricane Ivan, which left a swath of death and destruction across the Caribbean, wrought havoc on oil drilling operations in the Gulf of Mexico before rampaging across the Florida and Alabama coast on Thursday.",Oil Rig,negative,negative,negative,negative,finbert,
+Kimberly Clark Sets Cost Cut Plan. NEW YORK Reuters Kimberly Clark Corp. KMB.N said on Monday it is targeting 400 million to 500 million in cost savings over the next three years and still expects earnings this quarter to meet its previous expectations.,Kimberly Clark Sets Cost Cut Plan,positive,neutral,positive,positive,finbert,
+"EU Wants US Clarification on WTO Stance. The EU trade commissioner, Peter Mandelson, has asked US officials for their stance on threatened World Trade Organization action over aid to Airbus.",EU,neutral,neutral,neutral,neutral,llm,"```json
+{
+  ""label"": ""neutral"",
+  ""reasoning"": ""The sentence reports the EU's action of requesting clarification from the US regarding WTO proceedings. This is a factual statement about diplomatic communication with no evaluative tone—neither praising nor criticizing the EU.""
+}
+```"
+"Dollar Plunges on Greenspan Comments. The dollar sank across the board, dropping to multiyear lows against the yen and the euro on Friday, after Federal Reserve Chairman Alan Greenspan said demand for US",Greenspan,negative,negative,negative,negative,finbert,
+Prescription Drugs to Get Electronic IDs. The US Food and Drug Administration on Monday announced an anti counterfeiting initiative that would provide prescription drugs with an electronic fingerprint by outfitting them with tiny chips and antennas.,US Food and Drug Administration,positive,neutral,neutral,neutral,finbert,
+"Major PeopleSoft shareholder plans not to tender. Private Capital Management LP, which owns nearly a tenth of hostile takeover target PeopleSoft Inc., PSFT.O Quote, Profile, Research said on Tuesday that it will not tender its shares to Oracle Corp.",PeopleSoft,positive,neutral,neutral,neutral,finbert,
+"Schwab Cuts Trading Fees Again, Stock Off. NEW YORK Reuters Charles Schwab Corp. SCH.N the biggest U.S. discount brokerage, on Monday said it would cut trading fees for the second time since June in a bid to outmaneuver rivals amid fierce competition.",Schwab,negative,neutral,negative,negative,finbert,
+"Red Hat Names CFO After Restatements. NEW YORK Reuters Red Hat Inc. RHAT.O, a Linux software distributor that in July said it would restate three years of financial results, on Thursday named Charles Peters as chief financial officer.",Red Hat,neutral,neutral,neutral,neutral,finbert,
+Hollywood Wants BitTorrent Dead. The lobbying arm of the film studios files lawsuits against the operators of sites and servers that help users of file sharing networks locate movies and songs. By Xeni Jardin.,Hollywood,negative,negative,negative,negative,llm,"```json
+{
+  ""label"": ""negative"",
+  ""reasoning"": ""The sentence portrays Hollywood's lobbying efforts negatively by characterizing them as aggressive legal action ('files lawsuits') against file-sharing operators, framing the organization as adversarial rather than constructive.""
+}
+```"
+PM arrives in the Hague. Prime Minister Manmohan Singh arrived here tonight to participate in the India European Union EU summit during which a proposal for a strategic partnership will be finalised.,European Union EU,positive,neutral,neutral,neutral,finbert,
+"Europe s New War with America. The EU says competition is bad, especially if it might produce a winner.",EU,negative,negative,negative,negative,finbert,
+"Analysts want Ambani brothers to come clean on the ownership issue .... Business India Mumbai, Nov 25 A rift between the Ambani brothers who run the country 39 s business conglomerate the Reliance Group today spilled into the board room of power utility Reliance Energy Ltd.",Business India Mumbai,negative,neutral,negative,negative,finbert,
+Drugs Giant to Go Public on All Clinical Trials. British pharmaceuticals giant GlaxoSmithKline today agreed to make public information about all its clinical drug trials following accusations that it misled doctors about the safety of an anti depressant for children.,GlaxoSmithKline,positive,neutral,negative,negative,finbert,
+"Deutsche Bank, Thomas Weisel Join Research Settlement. Deutsche Bank DB NYSE news research and Thomas Weisel Partners, two holdouts from last year 39 s so called global settlement involving tainted Wall Street research, have finally reached their own deals with regulators.",Deutsche Bank,negative,neutral,positive,negative,llm,"```json
+{
+  ""label"": ""neutral"",
+  ""reasoning"": ""The sentence reports factually that Deutsche Bank reached a settlement deal with regulators regarding tainted research practices. While 'holdouts' and 'tainted' carry negative connotations about the underlying issue, the tone toward Deutsche Bank itself is informational rather than evaluative—it simply states they have 'finally reached their own deals.'""
+}
+```"
+"Firm Requests 39 Success Fee 39 in Enron Case. The firm led by the acting chief executive of Enron asked a bankruptcy judge for a 25 million quot success fee quot for its efforts in shepherding the company through nearly three years under Chapter 11 bankruptcy, a court filing shows.",Enron,neutral,neutral,positive,positive,finbert,
+"Trade Gap Widens to Record 55.5 Billion. WASHINGTON Reuters The U.S. trade gap widened nearly 9 percent in October to a record 55.5 billion as sky high oil prices helped propel imports into new territory, the government said on Tuesday, while a second report showed industrial output rose in November, as expected.",WASHINGTON Reuters,negative,neutral,positive,positive,finbert,
+Update 3 Jury Begins Deliberating Enron Barge Case. Jurors began deliberating Thursday in the first criminal trial to emerge from Enron Corp. 39 s 2001 collapse. The jury of six men and six women deliberated less than an hour late Thursday after hearing lengthy,Enron,neutral,neutral,neutral,neutral,finbert,
+"High Court Puts Limit On Lender Liability. The Supreme Court overturned a five figure damage award for an auto dealer s alleged loan scam, ruling that a federal appeals court had wrongly interpreted a federal fair credit law when it upheld the award last year.",Supreme Court,neutral,negative,negative,negative,finbert,

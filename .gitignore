@@ -3,8 +3,10 @@ __pycache__/
 *.pyc
 *.pyo
 .ipynb_checkpoints/
-dataset/
+dataset/ag_news/
 outputs/*.csv
 outputs/*.png
 .DS_Store
 .env
+/memory
+/paper

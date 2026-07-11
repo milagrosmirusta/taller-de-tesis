@@ -41,7 +41,7 @@ sobre noticias de negocios del corpus AG News (categoría *Business*, 29.931 art
 | **FinBERT** | `ProsusAI/finbert` — especializado en dominio financiero |
 | **Híbrido** | FinBERT clasifica casos de alta confianza; Claude Haiku maneja los ambiguos |
 
-La evaluación usa un **gold standard de 99 oraciones** anotadas manualmente,
+La evaluación usa un **gold standard de 100 oraciones** anotadas manualmente,
 métricas: Macro-F1 sobre tres clases (positivo / neutro / negativo).
 
 > **Nota metodológica:** Los resultados del sistema híbrido se obtuvieron con `temperature=0`
@@ -118,7 +118,7 @@ print(f"Cargado. Gold standard: {R['n']} registros | "
 md("""\
 ## 1. Gold Standard
 
-El gold standard consiste en **99 oraciones** del corpus Business de AG News
+El gold standard consiste en **100 oraciones** del corpus Business de AG News
 donde `dslim/bert-base-NER` detectó al menos una entidad ORG.
 Cada oración fue anotada manualmente con el sentimiento hacia la organización identificada.
 """)
@@ -329,7 +329,7 @@ for i in low_conf_idx[:N_EXAMPLES]:
 md("""\
 ## 5. Resultados Finales
 
-Comparación de los tres sistemas sobre el gold standard (n=99).
+Comparación de los tres sistemas sobre el gold standard (n=100).
 **Todos los números provienen del run canónico** (temperatura=0, guardado en
 `dataset/results/evaluation_results.json`).
 """)
@@ -388,7 +388,7 @@ ax_right.set_title('F1 por clase')
 ax_right.set_ylim(0, 1.0)
 ax_right.legend(fontsize=9)
 
-fig.suptitle('Comparación de sistemas de clasificación de sentimiento (gold standard, n=99)',
+fig.suptitle('Comparación de sistemas de clasificación de sentimiento (gold standard, n=100)',
              fontsize=12, y=1.01)
 plt.tight_layout()
 plt.savefig(f'{FIGS_PATH}fig_model_comparison.png')
@@ -423,7 +423,7 @@ print(f"\\textbf{{Híbrido (t=0.80)}} & \\textbf{{{hyb_f1:.4f}}} & \\textbf{{{sw
 print(f"Híbrido (t=0.90, ref.) & {sweep_t090['macro_f1']:.4f} & {sweep_t090['llm_rate']*100:.1f}\\% \\\\")
 print(r"\hline")
 print(r"\end{tabular}")
-print(r"\caption{Macro-F1 de los tres sistemas sobre el gold standard (n=99).}")
+print(r"\caption{Macro-F1 de los tres sistemas sobre el gold standard (n=100).}")
 print(r"\label{tab:results}")
 print(r"\end{table}")
 print()
