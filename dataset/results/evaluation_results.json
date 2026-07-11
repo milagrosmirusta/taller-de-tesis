@@ -83,42 +83,42 @@
       "macro_f1": 0.5683,
       "llm_rate": 0.0404,
       "llm_calls": 4,
-      "total": 99
+      "total": 100
     },
     {
       "threshold": 0.6,
       "macro_f1": 0.5906,
       "llm_rate": 0.1414,
       "llm_calls": 14,
-      "total": 99
+      "total": 100
     },
     {
       "threshold": 0.7,
       "macro_f1": 0.5932,
       "llm_rate": 0.1919,
       "llm_calls": 19,
-      "total": 99
+      "total": 100
     },
     {
       "threshold": 0.8,
       "macro_f1": 0.6021,
       "llm_rate": 0.2626,
       "llm_calls": 26,
-      "total": 99
+      "total": 100
     },
     {
       "threshold": 0.9,
       "macro_f1": 0.6059,
       "llm_rate": 0.4848,
       "llm_calls": 48,
-      "total": 99
+      "total": 100
     },
     {
       "threshold": 1.0,
       "macro_f1": 0.6183,
       "llm_rate": 1.0,
       "llm_calls": 99,
-      "total": 99
+      "total": 100
     }
   ],
   "hybrid_t090": {
