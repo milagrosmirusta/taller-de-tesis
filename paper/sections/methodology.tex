@@ -1,0 +1,69 @@
+\section{Metodología}
+
+El trabajo se organiza en tres etapas: reconocimiento de entidades nombradas,
+clasificación de sentimiento con tres sistemas, y evaluación comparativa sobre el
+gold standard.
+
+\subsection{Reconocimiento de entidades nombradas}
+
+Se utiliza el modelo preentrenado \texttt{dslim/bert-base-NER}~\citep{nasar2024},
+entrenado sobre el corpus CoNLL-2003~\citep{tjongkimsang2003}, para identificar
+automáticamente menciones de organizaciones (\textsc{org}) en cada noticia. El modelo
+se aplica sobre el texto original para preservar las señales lingüísticas que requiere
+(mayúsculas, puntuación). La estrategia de agregación \texttt{simple} consolida
+sub-palabras contiguas en una sola entidad.
+
+\subsection{Sistemas de clasificación de sentimiento}
+
+Para cada oración donde se detecta una mención de organización se aplican y comparan tres
+enfoques~\citep{vorakitphan2024, luo2024}. El análisis se realiza a nivel de oración (y no
+de documento) para capturar el contexto inmediato de cada mención.
+
+\subsubsection*{Sistema 1 — RoBERTa (línea de base)}
+
+Modelo de propósito general
+(\texttt{cardiffnlp/twitter-roberta-base-sentiment-latest}~\citep{liu2019roberta}),
+entrenado sobre Twitter. Se utiliza como línea de base que representa el rendimiento
+esperable sin especialización en dominio financiero.
+
+\subsubsection*{Sistema 2 — FinBERT}
+
+Modelo especializado~\citep{araci2019} (\texttt{ProsusAI/finbert}), entrenado sobre
+Financial PhraseBank. Permite evaluar si la especialización en dominio financiero aporta
+mejoras concretas sobre el modelo genérico.
+
+\subsubsection*{Sistema 3 — FinBERT + agente LLM (\textit{fallback})}
+
+Sistema híbrido en dos etapas:
+
+\begin{enumerate}
+  \item FinBERT clasifica la oración y devuelve el \textit{label} y su score de
+        confianza $c \in [0, 1]$.
+  \item Si $c \geq \tau$ → se acepta la predicción de FinBERT directamente.
+  \item Si $c < \tau$ → se delega al agente LLM (Claude Haiku,
+        \texttt{claude-haiku-4-5}), que recibe la oración y la entidad detectada
+        y produce una clasificación de sentimiento junto con un razonamiento explícito.
+\end{enumerate}
+
+El agente opera con temperatura $= 0$ para maximizar la reproducibilidad de los
+resultados. El diseño apunta a combinar la eficiencia de un modelo especializado
+con la capacidad de razonamiento contextual de un modelo de lenguaje grande, cubriendo
+los casos ambiguos que los clasificadores tradicionales manejan con menor precisión
+(negaciones, ironía, contexto financiero técnico).
+
+\subsection{Selección del umbral}
+
+El umbral $\tau$ no se fija a priori sino que se determina \textbf{empíricamente}
+mediante un sweep sobre el gold standard. Para cada $\tau \in \{0.50, 0.60, 0.70, 0.80,
+0.90, 1.00\}$ se calcula el Macro-F1 resultante y la tasa de derivación al LLM
+(porcentaje de casos delegados). El umbral óptimo se elige como el valor que maximiza
+el Macro-F1 sobre el gold standard, lo que responde directamente a la pregunta de
+investigación sobre el umbral adecuado.
+
+\subsection{Métricas de evaluación}
+
+La comparación principal se realiza mediante \textbf{Macro-F1}, que promedia el F1 de
+cada clase con igual peso independientemente de su frecuencia. Esto es relevante dado
+el desbalance moderado del gold standard (ver Tabla~\ref{tab:gold}).
+Se reportan también precisión y \textit{recall} por clase en el classification report
+del sistema ganador.

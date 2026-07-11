@@ -1,0 +1,114 @@
+\section{Datos y análisis exploratorio}
+
+\subsection{Conjunto de datos}
+
+Se utiliza el \textbf{AG News Dataset}~\citep{zhang2015}, un corpus de libre acceso
+compuesto por aproximadamente 120.000 noticias en inglés distribuidas en cuatro categorías:
+\textit{World}, \textit{Sports}, \textit{Business} y \textit{Sci/Tech}. El análisis se
+restringe a la categoría \textit{Business} por dos razones complementarias: la densidad de
+menciones de organizaciones comerciales es significativamente mayor en esa categoría, y el
+modelo de comparación (FinBERT) fue entrenado específicamente sobre texto financiero y de
+negocios, lo que garantiza una evaluación en dominio consistente. El dataset es público,
+ampliamente utilizado como \textit{benchmark} en tareas de clasificación de texto, y su
+estructura (título más descripción por artículo) lo hace adecuado para tareas de extracción
+de entidades y análisis de sentimiento a nivel de oración.
+
+Para la evaluación del sistema se construyó un conjunto de referencia
+(\textit{gold standard}) mediante la anotación manual de 99 noticias de la categoría
+\textit{Business}. Se seleccionaron únicamente noticias donde el modelo NER detectó al
+menos una entidad de tipo \textsc{org}, y cada oración fue etiquetada por la investigadora
+con su tono percibido hacia la organización identificada (positivo, negativo o neutro).
+
+\subsection{Descripción general del corpus}
+
+El corpus de trabajo está compuesto por 30.000 noticias correspondientes a la categoría
+\textit{Business} del conjunto de entrenamiento de AG News. Tras el filtrado de publinotas
+(descripto a continuación), el corpus final comprende \textbf{29.931 noticias}. La
+distribución de categorías en el dataset es perfectamente balanceada (30.000 noticias por
+clase en entrenamiento, 1.900 en prueba), lo que no introduce sesgo de clase en el modelo
+al restringir el análisis a una única categoría.
+
+\subsection{Calidad de los datos}
+
+El dataset no presenta valores nulos ni filas duplicadas en ninguna de sus columnas. Las
+columnas \textit{Title} y \textit{Description} son cadenas de texto en formato UTF-8,
+listas para procesar. La longitud mediana de los textos (título más descripción
+concatenados) es de \textbf{39 palabras}, con una media de 38,5 y una desviación estándar
+de 8,2 palabras. Ninguna noticia supera las 350 palabras, lo que implica que el 0\% del
+corpus excede el límite de 512 \textit{tokens} de BERT. Este resultado confirma que el
+truncamiento aplicado por FinBERT y RoBERTa no descarta información relevante en ninguna
+noticia del corpus.
+
+\subsection{Detección y filtrado de publinotas}
+
+Las publinotas son contenido patrocinado que adopta el formato de una nota periodística.
+Si no se filtran, el sentimiento detectado hacia las marcas puede quedar sesgado hacia
+valores positivos artificialmente. Se implementó un filtro heurístico basado en
+expresiones regulares que detecta términos indicadores de comunicados de prensa y
+\textit{wire services}: \textit{press release}, \textit{sponsored}, \textit{PRNewswire},
+\textit{BusinessWire} y \textit{Globe Newswire}, entre otros. El patrón
+\textit{advertising/advertisement} fue evaluado pero excluido del filtro final, ya que
+generó 204 falsos positivos en la categoría \textit{Business}.
+
+Aplicado el filtro, se detectaron \textbf{69 publinotas} (0,23\% del corpus de trabajo).
+Una validación empírica corriendo FinBERT sobre las 69 publinotas detectadas y sobre una
+muestra equivalente de noticias regulares mostró que las publinotas no presentan un sesgo
+positivo claro: exhiben 24,6\% de sentimiento positivo frente al 31,9\% de las noticias
+regulares. Este resultado contraintuitivo puede explicarse porque el filtro conservador
+captura principalmente comunicados institucionales de tono neutro o negativo
+(\textit{PRNewswire}, \textit{BusinessWire}), mientras que las publinotas de tono
+favorable pueden estar enmascaradas como noticias ordinarias. El filtro se mantiene como
+medida preventiva, declarando explícitamente esta limitación.
+
+\subsection{Fuentes de las noticias}
+
+El 92\% de las noticias no presenta una fuente identificable en el título. Entre las
+fuentes identificables, Reuters (1.260 noticias) concentra la mayor parte, seguido de AP
+(221), AFP (193) y Forbes.com (69). La dominancia de agencias angloamericanas constituye
+una limitación del corpus: la cobertura puede estar sesgada hacia grandes corporaciones
+con presencia en los mercados financieros estadounidenses.
+
+\begin{table}[H]
+  \centering
+  \begin{tabular}{lc}
+    \toprule
+    \textbf{Aspecto} & \textbf{Resultado} \\
+    \midrule
+    Tamaño del corpus (entrenamiento) & 29.931 noticias \\
+    Categoría incluida                & Business \\
+    Valores nulos                     & 0 \\
+    Filas duplicadas                  & 0 \\
+    Longitud mediana por noticia      & 39 palabras \\
+    Noticias sobre límite de BERT     & 0\% \\
+    Publinotas detectadas y filtradas & 69 (0,23\%) \\
+    \bottomrule
+  \end{tabular}
+  \caption{Resumen del corpus de trabajo tras el filtrado de publinotas.}
+  \label{tab:corpus}
+\end{table}
+
+\subsection{Gold standard de evaluación}
+
+\begin{table}[H]
+  \centering
+  \begin{tabular}{lcc}
+    \toprule
+    \textbf{Clase} & \textbf{N} & \textbf{\%} \\
+    \midrule
+    Positivo & 35 & 35,4\% \\
+    Neutro   & 24 & 24,2\% \\
+    Negativo & 40 & 40,4\% \\
+    \midrule
+    Total    & 99 & 100\% \\
+    \bottomrule
+  \end{tabular}
+  \caption{Distribución de clases en el gold standard de sentimiento (99 oraciones
+  con entidades ORG anotadas manualmente).}
+  \label{tab:gold}
+\end{table}
+
+Las 99 oraciones del gold standard fueron seleccionadas aleatoriamente de entre las
+noticias del conjunto de entrenamiento de AG News en las que el modelo NER detectó al
+menos una entidad \textsc{org}. El campo de evaluación es la oración completa (título más
+descripción concatenados), y la etiqueta refleja el tono hacia la organización principal
+identificada en cada texto.

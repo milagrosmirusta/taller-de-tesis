@@ -1,0 +1,86 @@
+\documentclass[12pt, a4paper]{article}
+
+% --- Idioma y codificación ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+
+% --- Tipografía ---
+\usepackage{lmodern}
+\usepackage{microtype}
+
+% --- Márgenes ---
+\usepackage[margin=2.5cm]{geometry}
+
+% --- Interlineado ---
+\usepackage{setspace}
+\setstretch{1.15}
+
+% --- Tablas y figuras ---
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{multirow}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{caption}
+\captionsetup{font=small, labelfont=bf}
+
+% --- Matemática ---
+\usepackage{amsmath}
+
+% --- Colores y código ---
+\usepackage{xcolor}
+\usepackage{listings}
+\lstset{
+  basicstyle=\ttfamily\small,
+  backgroundcolor=\color{gray!10},
+  frame=single,
+  breaklines=true,
+}
+
+% --- Hipervínculos ---
+\usepackage[colorlinks=true, linkcolor=black, citecolor=black, urlcolor=blue]{hyperref}
+
+% --- Referencias ---
+\usepackage{natbib}
+\bibliographystyle{plainnat}
+
+% --- Encabezados ---
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{\small Irusta, M. --- Taller de Tesis I, 2026}
+\lhead{\small Análisis de cobertura mediática de marcas}
+\cfoot{\thepage}
+
+% --------------------------------------------------------------------------
+\begin{document}
+
+\begin{titlepage}
+  \centering
+  \vspace*{2cm}
+  {\Large\bfseries Análisis automático de la cobertura mediática de marcas\\[0.4em]
+  mediante reconocimiento de entidades y clasificación\\[0.4em]
+  de sentimiento en noticias digitales\par}
+  \vspace{1.5cm}
+  {\large Irusta, Milagros\par}
+  \vspace{0.5cm}
+  {\normalsize Taller de Tesis I\par}
+  {\normalsize 2026\par}
+  \vfill
+\end{titlepage}
+
+\tableofcontents
+\newpage
+
+\input{sections/intro}
+\input{sections/related}
+\input{sections/data}
+\input{sections/methodology}
+\input{sections/results}
+\input{sections/discussion}
+\input{sections/conclusions}
+
+\bibliography{references}
+
+\end{document}

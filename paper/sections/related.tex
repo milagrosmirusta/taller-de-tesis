@@ -1,0 +1,36 @@
+\section{Marco teórico}
+
+A continuación se presentan las referencias centrales que enmarcan teóricamente este
+trabajo, junto con su aporte específico al proyecto.
+
+\citet{nasar2024} realizan una revisión exhaustiva del estado del arte en reconocimiento
+de entidades nombradas, comparando enfoques tradicionales (basados en características
+lingüísticas y modelos de Markov ocultos) con modelos modernos basados en transformers.
+Su aporte al presente proyecto es doble: por un lado, justifica la elección del modelo
+\texttt{dslim/bert-base-NER} como herramienta de extracción, al demostrar la superioridad
+de los modelos preentrenados en tareas de NER sobre texto periodístico. Por otro lado,
+provee el marco conceptual para interpretar los resultados de la evaluación del NER en
+términos de precisión y exhaustividad.
+
+\citet{vorakitphan2024} proponen un enfoque de comprensión profunda de contenido que
+combina extracción de entidades con análisis de sentimiento orientado a aspectos sobre
+modelos fundacionales. Su trabajo es el antecedente directo más cercano a la arquitectura
+propuesta en esta investigación: muestra que la combinación de ambas técnicas a nivel de
+oración (y no de documento) permite obtener inferencias más precisas sobre la percepción
+de entidades específicas. Este resultado respalda la decisión metodológica central del
+presente trabajo.
+
+\citet{luo2024} presentan una revisión sistemática de las técnicas de análisis de
+sentimiento basado en aspectos, cubriendo dominios, métodos y tendencias recientes.
+Su aporte concreto es la fundamentación de la decisión de analizar el sentimiento a
+nivel de oración en lugar del documento completo, señalando que el análisis a nivel de
+documento diluye el tono asociado a entidades específicas cuando una noticia menciona
+múltiples organizaciones con valoraciones distintas. Además, la revisión fundamenta la
+elección de RoBERTa como modelo de referencia genérico para la tarea de clasificación de
+sentimiento a nivel de oración.
+
+\citet{araci2019} propone FinBERT, un modelo basado en BERT entrenado sobre el corpus
+Financial PhraseBank específicamente para tareas de análisis de sentimiento en textos
+financieros. La elección de FinBERT como modelo especializado en este trabajo se apoya
+directamente en los resultados reportados por el autor, que muestran mejoras sustanciales
+sobre modelos genéricos en el dominio financiero.

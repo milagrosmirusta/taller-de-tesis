@@ -1,0 +1,38 @@
+\section{Conclusiones}
+
+Este trabajo construyó y evaluó un sistema de NLP para el análisis automático de cobertura
+mediática de organizaciones en noticias financieras. El sistema combina reconocimiento de
+entidades nombradas con tres enfoques alternativos de clasificación de sentimiento,
+evaluados sobre un gold standard de 99 oraciones anotadas manualmente.
+
+Los resultados principales son tres:
+
+\textbf{Primero}, la especialización en dominio financiero no aporta una mejora sustancial
+sobre un modelo genérico en este corpus. FinBERT y RoBERTa obtienen Macro-F1 comparables
+(0,549 vs.\ 0,543), lo que sugiere que las características del corpus de AG News
+--- textos breves con vocabulario financiero directo --- reducen el beneficio de la
+especialización temática.
+
+\textbf{Segundo}, el sistema híbrido FinBERT + agente LLM sí muestra una mejora
+sustancial: un Macro-F1 de 0,602 con $\tau = 0.80$ (+9,7\% sobre FinBERT, con solo
+el 26,3\% de llamadas al agente). La fuente de esta mejora es precisa y cuantificable:
+en los 26 casos de baja confianza donde interviene el agente, FinBERT solo obtiene 0,36
+de Macro-F1, mientras que el agente obtiene 0,55 --- una diferencia de +0.19 puntos
+en los casos más difíciles.
+
+\textbf{Tercero}, la metodología del sweep empírico para la selección del umbral responde
+directamente la pregunta sobre cómo calibrar el sistema: no solo identifica el umbral
+óptimo sino que produce la curva completa rendimiento -- costo, que permite elegir el
+punto de operación según las restricciones del contexto de aplicación.
+
+\subsection*{Trabajo futuro}
+
+Los resultados de este trabajo abren varias líneas de extensión. Ampliar el gold standard
+a 300--500 oraciones con anotación multi-anotador permitiría calcular concordancia
+inter-anotadora y estimar intervalos de confianza para las diferencias reportadas.
+Evaluar el sistema sobre corpus más recientes (noticias post-2020) permitiría verificar
+la generalización de los resultados a un vocabulario financiero más contemporáneo.
+Finalmente, analizar los razonamientos explícitos producidos por el agente LLM podría
+revelar los patrones lingüísticos que hacen difíciles los casos ambiguos,
+contribuyendo al entendimiento de las limitaciones de los modelos de sentimiento
+en dominio financiero.
