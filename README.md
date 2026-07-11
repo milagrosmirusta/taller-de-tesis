@@ -2,7 +2,6 @@
 
 NER + clasificación de sentimiento sobre titulares y copetes de noticias digitales.
 
-Taller de Tesis I — Entrega IV — 2026 — Irusta, Milagros
 
 ## Objetivo
 
@@ -28,7 +27,7 @@ El detalle completo (matrices de confusión, análisis cualitativo de errores, l
 
 ## Dataset
 
-[AG News](https://arxiv.org/abs/1509.01626), categoría **Business** — 30.000 noticias de entrenamiento, 1.900 de test. Cada registro trae solo título (`Title`) y copete (`Description`), no la noticia completa.
+[AG News](https://www.kaggle.com/datasets/amananandrai/ag-news-classification-dataset), categoría **Business** — 30.000 noticias de entrenamiento, 1.900 de test. Cada registro trae solo título (`Title`) y copete (`Description`), no la noticia completa.
 
 - Tras filtrar publinotas (comunicados de prensa / wire services detectados heurísticamente): **29.931 noticias**.
 - Gold standard de evaluación: **100 oraciones** anotadas manualmente (sentimiento hacia la organización detectada por el NER), construido a partir de oraciones donde el NER ya había detectado al menos una entidad `ORG`.
@@ -54,7 +53,7 @@ AG News (Business) → filtro de publinotas → NER (ORG) → sentimiento por or
 ```
 src/            pipeline (carga, NER, sentimiento, agente híbrido, evaluación)
 notebooks/      EDA (eda.ipynb) y análisis final (analysis.ipynb, generado por src/build_notebook.py)
-dataset/        datos + resultados — NO versionado en git (ver Setup)
+dataset/        datos + resultados 
 requirements.txt
 .env.example    variables de entorno necesarias (API key del agente)
 ```
